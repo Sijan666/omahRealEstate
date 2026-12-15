@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -19,20 +19,24 @@
     <header class="header">
         <!-- container start -->
         <div class="container relative">
-            <div class="lg:flex lg:justify-between">
+            <div class="flex items-center justify-between">
                 <!-- header logo -->
-                <div class="logo">
-                    <img src="images/logo.png" alt="logo">
-                </div>
+                <a href="index.html" class="logo" aria-label="Omah home">
+                    <img src="images/logo.png" alt="Omah logo">
+                </a>
                 <!-- header logo -->
+                <!-- mobile menu button -->
+                <button id="navToggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navMenu" class="lg:hidden text-[#203239] text-2xl cursor-pointer">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </button>
+                <!-- mobile menu button -->
                 <!-- nav start here -->
-                 <i class="fa-solid fa-bars-staggered lg:hidden! absolute top-3 right-5 "></i>
-                <nav>
-                    <ul class="lg:flex lg:gap-x-25 gap-x-5 hidden lg:block">
-                        <li class="navLi">Home</li>
-                        <li class="navLi">About</li>
-                        <li class="navLi">Properties</li>
-                        <li class="navLi">Contact</li>
+                <nav id="navMenu" class="hidden lg:block absolute lg:static left-0 right-0 top-full z-40 bg-[#EEEDDE] lg:bg-transparent px-5 pb-5 pt-2 lg:p-0">
+                    <ul class="flex flex-col gap-y-3 lg:flex-row lg:gap-x-25">
+                        <li><a href="index.html" class="navLi active" aria-current="page">Home</a></li>
+                        <li><a href="about.html" class="navLi">About</a></li>
+                        <li><a href="properties.html" class="navLi">Properties</a></li>
+                        <li><a href="contact.html" class="navLi">Contact</a></li>
                     </ul>
                 </nav>
                 <!-- nav end here -->
@@ -46,23 +50,23 @@
     <section class="banner bg-[#EEEDDE]">
         <!-- container start -->
         <div class="container">
-            <div class="lg:flex lg:justify-between">
+            <div class="flex flex-col lg:flex-row lg:justify-between lg:items-center gap-y-10 lg:gap-x-10">
                 <!-- banner left -->
-                <div class="left">
+                <div class="left w-full">
                     <h1 class="bannerLeftH1">Temukan Hunian Keluarga Sesuai Keinginanmu</h1>
                     <p class="bannerLeftp">Menyediakan hunian bagi keluarga anda dengan varian pilihan dan lokasi yangstrategis di kota anda dengan cara yang lebih mudah.</p>
-                    <div class="pt-13.75 lg:flex gap-x-3.75">
-                        <div class="relative">
-                            <input type="text" name="" placeholder=" Search location, properties, residental group" class="bannerInput">
-                            <i class="fa-solid fa-location-dot absolute top-7 left-5 mr-5"></i>
+                    <div class="pt-8 lg:pt-13.75 flex flex-col sm:flex-row gap-3 sm:gap-x-3.75">
+                        <div class="relative w-full lg:w-auto">
+                            <input id="heroSearchInput" type="text" name="search" placeholder="Search location, properties, residental group" class="bannerInput">
+                            <i class="fa-solid fa-location-dot absolute top-1/2 -translate-y-1/2 left-4"></i>
                         </div>
-                        <button class="inputBtn">Search</button>
+                        <button id="heroSearchBtn" type="button" class="inputBtn">Search</button>
                     </div>
                 </div>
                 <!-- banner left -->
                 <!-- banner right -->
-                <div class="right">
-                    <img src="images/bannerImg.png" alt="">
+                <div class="right w-full lg:w-auto">
+                    <img src="images/bannerImg.png" alt="" class="w-full h-auto">
                 </div>
                 <!-- banner right -->
             </div>
@@ -76,7 +80,7 @@
         <!-- container start -->
         <div class="container">
             <h3 class="serviceTagh3">Tahapan Pembelian Properti yang Mudah dan Cepat</h3>
-            <div class="flex justify-between">
+            <div class="flex flex-col lg:flex-row lg:justify-between gap-y-4 lg:gap-x-6">
                 <!-- service card -->
                 <div class="services group">
                     <div class="serviceInside">
@@ -119,19 +123,19 @@
         <div class="container">
             <h4 class="favoritTitleh4">Pilihan konsumen</h4>
             <h3 class="favoritTitle">Residen Favorit</h3>
-            <div class="flex justify-between pt-17 gap-x-16">
+            <div class="flex flex-col lg:flex-row justify-between pt-10 lg:pt-17 gap-10 lg:gap-x-16 items-stretch lg:items-start">
                 <!-- left side start -->
                 <div class="favoImg w-full">
-                    <img src="images/favo.png" alt="">
+                    <img src="images/favo.png" alt="" class="w-full h-auto">
                 </div>
                 <!-- left side end -->
                 <!-- right side start -->
-                <div class="favoText -mt-35">
+                <div class="favoText mt-2 lg:-mt-35 w-full">
                     <h3 class="favoTexth3">Bangunan yang dirancang oleh Aristektur Handal</h3>
                     <p class="favoTextp">Tanpa diragukan, properti yang disediakan dalam webiste kami merupakan hasil kerjasama secara profesional dengan para Arsitektur ternama dan Developer yang terpercaya.</p>
-                    <div class="flex gap-x-12">
-                        <button class="favoBtn"><i class="fa-solid fa-phone mr-3"></i>Hubungi Kami</button>
-                        <button class="favoBtn">Explore lebih banyak</button>
+                    <div class="flex flex-col sm:flex-row gap-4 sm:gap-x-12">
+                        <a href="contact.html" class="favoBtn inline-flex items-center justify-center"><i class="fa-solid fa-phone mr-3"></i>Hubungi Kami</a>
+                        <a href="properties.html" class="favoBtn inline-flex items-center justify-center">Explore lebih banyak</a>
                     </div>
                 </div>
                 <!-- right side end -->
@@ -146,7 +150,7 @@
         <div class="container">
             <h4 class="berbagaiTitleh4">Pilihan Auditor</h4>
             <h3 class="berbagaiTitleh3">Residen Berbagai Kota</h3>
-            <div class="flex justify-between pt-16 gap-x-6 items-start!">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 pt-10 lg:pt-16 gap-8 lg:gap-x-6">
                 <!-- berbagai card -->
                 <div class="">
                     <div class="img">
@@ -183,11 +187,11 @@
     <section class="contact">
         <!-- container start -->
         <div class="container">
-            <div class="flex justify-between">
+            <div class="flex flex-col lg:flex-row justify-between gap-10">
                 <!-- left side start -->
-                <div class="left">
+                <div class="left w-full">
                     <h3 class="contactTitle">Hubungi Kami</h3>
-                    <div class="pt-18.5 flex gap-x-6">
+                    <div class="pt-8 lg:pt-18.5 flex flex-col sm:flex-row gap-6">
                         <!-- contact card -->
                         <div class="contactCard">
                             <div class="flex gap-x-6">
@@ -224,10 +228,10 @@
                 </div>
                 <!-- left side end -->
                 <!-- right side start -->
-                <div class="right">
+                <div class="right w-full lg:w-auto">
                     <h3 class="contactRightH3">Penghargaan</h3>
-                    <div class="pt-17.25">
-                        <img src="images/contactImg.png" alt="">
+                    <div class="pt-8 lg:pt-17.25">
+                        <img src="images/contactImg.png" alt="" class="max-w-full h-auto">
                     </div>
                 </div>
                 <!-- right side end -->
@@ -240,20 +244,20 @@
     <footer class="footer">
         <!-- container start -->
         <div class="container">
-            <div class="flex justify-between">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
                 <!-- left side -->
-                <div class="left">
-                    <img src="images/footerLogo.png" alt="">
-                </div>
+                <a href="index.html" class="left" aria-label="Omah home">
+                    <img src="images/footerLogo.png" alt="Omah logo">
+                </a>
                 <!-- left side -->
                 <!-- right side -->
                 <div class="right">
-                    <div class="flex gap-x-16">
+                    <div class="flex gap-x-8 lg:gap-x-16">
                         <!-- footer icons -->
-                        <i class="fa-brands fa-instagram footerIcon"></i>
-                        <i class="fa-brands fa-facebook-f footerIcon"></i>
-                        <i class="fa-brands fa-tumblr footerIcon"></i>
-                        <i class="fa-brands fa-linkedin-in footerIcon"></i>
+                        <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram footerIcon"></i></a>
+                        <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f footerIcon"></i></a>
+                        <a href="https://www.tumblr.com" target="_blank" rel="noopener" aria-label="Tumblr"><i class="fa-brands fa-tumblr footerIcon"></i></a>
+                        <a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in footerIcon"></i></a>
                         <!-- footer icons -->
                     </div>
                 </div>
@@ -263,5 +267,6 @@
         <!-- container end -->
     </footer>
     <!-- footer part end -->
+    <script src="js/script.js"></script>
 </body>
 </html>
