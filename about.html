@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kenali Omah: cerita, misi, arsitek, dan komitmen kami menghadirkan hunian berkualitas di berbagai kota Indonesia.">
+    <title>Tentang Kami | Omah</title>
+    <!-- google fonts start here -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- google fonts end here -->
+    <!-- all css link here -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="src/output.css">
+    <!-- all css link here -->
+</head>
+<body>
+    <!-- header start here -->
+    <header class="header">
+        <!-- container start -->
+        <div class="container relative">
+            <div class="flex items-center justify-between">
+                <!-- header logo -->
+                <a href="index.html" class="logo" aria-label="Omah home">
+                    <img src="images/logo.png" alt="Omah logo">
+                </a>
+                <!-- header logo -->
+                <!-- mobile menu button -->
+                <button id="navToggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navMenu" class="lg:hidden text-[#203239] text-2xl cursor-pointer">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </button>
+                <!-- mobile menu button -->
+                <!-- nav start here -->
+                <nav id="navMenu" class="hidden lg:block absolute lg:static left-0 right-0 top-full z-40 bg-[#EEEDDE] lg:bg-transparent px-5 pb-5 pt-2 lg:p-0">
+                    <ul class="flex flex-col gap-y-3 lg:flex-row lg:gap-x-25">
+                        <li><a href="index.html" class="navLi">Home</a></li>
+                        <li><a href="about.html" class="navLi active" aria-current="page">About</a></li>
+                        <li><a href="properties.html" class="navLi">Properties</a></li>
+                        <li><a href="contact.html" class="navLi">Contact</a></li>
+                    </ul>
+                </nav>
+                <!-- nav end here -->
+            </div>
+        </div>
+        <!-- container end -->
+    </header>
+    <!-- header end here -->
+
+    <main>
+        <!-- page header start -->
+        <section class="pageHeader">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="index.html" class="breadcrumbLink">Home</a>
+                    <span class="breadcrumbSep">/</span>
+                    <span class="breadcrumbCurrent">About</span>
+                </nav>
+                <h1 class="pageHeaderH1 pt-5">Membangun Hunian, Menumbuhkan Cerita</h1>
+                <p class="pageHeaderP">Omah lahir dari keyakinan bahwa rumah terbaik adalah rumah yang tumbuh bersama penghuninya. Kami menghubungkan keluarga Indonesia dengan hunian berkualitas, lokasi strategis, dan proses pembelian yang jujur.</p>
+            </div>
+        </section>
+        <!-- page header end -->
+
+        <!-- story start -->
+        <section class="aboutSection">
+            <div class="container">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-x-20 items-center">
+                    <!-- image side -->
+                    <div class="aboutImgWrap">
+                        <img src="images/favo.png" alt="Hunian Omah yang dirancang bersama arsitek" class="aboutImg">
+                        <div class="aboutBadge">
+                            <img src="images/contactImg.png" alt="Penghargaan properti Omah" class="aboutBadgeImg">
+                            <div>
+                                <h5 class="aboutBadgeH5">Awarded 2025</h5>
+                                <p class="aboutBadgeP">Best Family Residence Developer</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- image side -->
+                    <!-- text side -->
+                    <div>
+                        <p class="sectionTag">Cerita Kami</p>
+                        <h2 class="sectionTitle">Rumah bukan sekadar bangunan, melainkan tempat cerita tumbuh</h2>
+                        <p class="aboutP">Berawal dari satu proyek kecil di Surabaya pada 2014, Omah kini hadir di berbagai kota besar Indonesia. Setiap hunian kami rancang bersama arsitek lokal, mempertimbangkan iklim tropis, kebiasaan keluarga Indonesia, dan potensi lingkungan sekitar.</p>
+                        <p class="aboutP">Kami percaya bahwa membeli rumah seharusnya terasa seperti memulai babak baru, bukan menghadapi proses yang rumit. Karena itu kami menyederhanakan tahapan booking, KPR, hingga sertifikasi agar keluarga Anda bisa fokus pada hal yang paling penting: membangun kenangan.</p>
+                        <div class="flex flex-col gap-y-3 pt-7">
+                            <div class="aboutCheck">
+                                <span class="aboutCheckIcon"><i class="fa-solid fa-check"></i></span>
+                                <span>Hunian siap huni dengan spesifikasi yang jelas dan transparan</span>
+                            </div>
+                            <div class="aboutCheck">
+                                <span class="aboutCheckIcon"><i class="fa-solid fa-check"></i></span>
+                                <span>Pendampingan KPR bersama bank rekanan resmi</span>
+                            </div>
+                            <div class="aboutCheck">
+                                <span class="aboutCheckIcon"><i class="fa-solid fa-check"></i></span>
+                                <span>Lokasi yang dipilih berdasarkan akses, sekolah, dan fasilitas umum</span>
+                            </div>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-3 pt-9">
+                            <a href="properties.html" class="btnDark">Lihat Properti <i class="fa-solid fa-arrow-right"></i></a>
+                            <a href="contact.html" class="btnGhost">Konsultasi Gratis</a>
+                        </div>
+                    </div>
+                    <!-- text side -->
+                </div>
+            </div>
+        </section>
+        <!-- story end -->
+
+        <!-- mission start -->
+        <section class="aboutSectionAlt">
+            <div class="container">
+                <div class="max-w-[640px]">
+                    <p class="sectionTag">Misi &amp; Visi</p>
+                    <h2 class="sectionTitle">Arah yang kami pegang dalam setiap hunian</h2>
+                    <p class="sectionDesc pt-4">Tiga prinsip ini menjadi kompas kami sejak hari pertama, dari memilih lahan hingga menyerahkan kunci kepada pemiliknya.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-10 lg:pt-14">
+                    <!-- mission card -->
+                    <div class="missionCard">
+                        <div class="missionIcon"><i class="fa-solid fa-bullseye"></i></div>
+                        <h3 class="missionTitle">Misi Kami</h3>
+                        <p class="missionP">Menghadirkan hunian berkualitas dengan harga yang wajar, didukung desain tropis yang nyaman dan lokasi yang mendukung keseharian keluarga Indonesia.</p>
+                    </div>
+                    <!-- mission card -->
+                    <!-- mission card -->
+                    <div class="missionCard">
+                        <div class="missionIcon"><i class="fa-solid fa-eye"></i></div>
+                        <h3 class="missionTitle">Visi Kami</h3>
+                        <p class="missionP">Menjadi platform properti paling dipercaya di Indonesia, tempat setiap keluarga dapat menemukan rumah dengan proses yang mudah, jujur, dan menyenangkan.</p>
+                    </div>
+                    <!-- mission card -->
+                    <!-- mission card -->
+                    <div class="missionCard">
+                        <div class="missionIcon"><i class="fa-solid fa-handshake-angle"></i></div>
+                        <h3 class="missionTitle">Nilai Kami</h3>
+                        <p class="missionP">Transparansi harga, kualitas material, dan pelayanan setelah serah terima adalah janji yang kami jaga di setiap proyek yang kami bangun.</p>
+                    </div>
+                    <!-- mission card -->
+                </div>
+            </div>
+        </section>
+        <!-- mission end -->
+
+        <!-- stats start -->
+        <section class="aboutSection">
+            <div class="container">
+                <div class="statsBar">
+                    <div class="statItem">
+                        <p class="statNumber" data-target="1250" data-suffix="+">0</p>
+                        <p class="statLabel">Properti Terjual</p>
+                    </div>
+                    <div class="statItem">
+                        <p class="statNumber" data-target="980" data-suffix="+">0</p>
+                        <p class="statLabel">Keluarga Bahagia</p>
+                    </div>
+                    <div class="statItem">
+                        <p class="statNumber" data-target="45" data-suffix="+">0</p>
+                        <p class="statLabel">Arsitek Terpercaya</p>
+                    </div>
+                    <div class="statItem">
+                        <p class="statNumber" data-target="28" data-suffix="">0</p>
+                        <p class="statLabel">Penghargaan</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- stats end -->
+
+        <!-- why choose us start -->
+        <section class="aboutSection">
+            <div class="container">
+                <div class="max-w-[640px]">
+                    <p class="sectionTag">Kenapa Omah</p>
+                    <h2 class="sectionTitle">Alasan keluarga mempercayakan huniannya kepada kami</h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 pt-10 lg:pt-14">
+                    <!-- why card -->
+                    <div class="whyCard">
+                        <div class="whyIcon"><i class="fa-solid fa-location-dot"></i></div>
+                        <h3 class="whyTitle">Lokasi Strategis</h3>
+                        <p class="whyP">Dipilih dekat dengan akses tol, sekolah, rumah sakit, dan pusat perbelanjaan agar waktu bersama keluarga tidak habis di jalan.</p>
+                    </div>
+                    <!-- why card -->
+                    <!-- why card -->
+                    <div class="whyCard">
+                        <div class="whyIcon"><i class="fa-solid fa-compass-drafting"></i></div>
+                        <h3 class="whyTitle">Arsitektur Berkualitas</h3>
+                        <p class="whyP">Setiap unit dirancang oleh arsitek berpengalaman dengan material pilihan yang tahan iklim tropis dan minim perawatan.</p>
+                    </div>
+                    <!-- why card -->
+                    <!-- why card -->
+                    <div class="whyCard">
+                        <div class="whyIcon"><i class="fa-solid fa-file-signature"></i></div>
+                        <h3 class="whyTitle">Pendampingan KPR</h3>
+                        <p class="whyP">Tim kami membantu simulasi, pengajuan, hingga akad KPR bersama bank rekanan sehingga prosesnya lebih tenang.</p>
+                    </div>
+                    <!-- why card -->
+                    <!-- why card -->
+                    <div class="whyCard">
+                        <div class="whyIcon"><i class="fa-solid fa-tags"></i></div>
+                        <h3 class="whyTitle">Harga Transparan</h3>
+                        <p class="whyP">Tidak ada biaya tersembunyi. Semua spesifikasi, cicilan, dan biaya tambahan dijelaskan sejak awal sebelum booking.</p>
+                    </div>
+                    <!-- why card -->
+                </div>
+            </div>
+        </section>
+        <!-- why choose us end -->
+
+        <!-- team start -->
+        <section class="aboutSectionAlt">
+            <div class="container">
+                <div class="max-w-[640px]">
+                    <p class="sectionTag">Tim Kami</p>
+                    <h2 class="sectionTitle">Bertemu dengan para arsitek di balik hunian Omah</h2>
+                    <p class="sectionDesc pt-4">Kolaborasi arsitek, perencana kota, dan desainer interior yang berpengalaman di proyek residensial Indonesia.</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 pt-10 lg:pt-14">
+                    <!-- team card -->
+                    <div class="teamCard">
+                        <div class="teamAvatar">
+                            <span class="teamInitials">AP</span>
+                            <i class="fa-solid fa-user-tie teamAvatarIcon"></i>
+                        </div>
+                        <div class="teamBody">
+                            <h3 class="teamName">Ardhi Pratama</h3>
+                            <p class="teamRole">Principal Architect</p>
+                            <p class="teamP">15 tahun merancang residensial tropis dengan fokus pada pencahayaan alami dan sirkulasi udara.</p>
+                            <div class="teamSocial">
+                                <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="teamSocialIcon" aria-label="LinkedIn Ardhi Pratama"><i class="fa-brands fa-linkedin-in"></i></a>
+                                <a href="https://www.instagram.com" target="_blank" rel="noopener" class="teamSocialIcon" aria-label="Instagram Ardhi Pratama"><i class="fa-brands fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- team card -->
+                    <!-- team card -->
+                    <div class="teamCard">
+                        <div class="teamAvatar">
+                            <span class="teamInitials">SM</span>
+                            <i class="fa-solid fa-couch teamAvatarIcon"></i>
+                        </div>
+                        <div class="teamBody">
+                            <h3 class="teamName">Sinta Maharani</h3>
+                            <p class="teamRole">Interior Architect</p>
+                            <p class="teamP">Mengubah denah menjadi ruang tinggal yang hangat, fungsional, dan sesuai kebiasaan keluarga Indonesia.</p>
+                            <div class="teamSocial">
+                                <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="teamSocialIcon" aria-label="LinkedIn Sinta Maharani"><i class="fa-brands fa-linkedin-in"></i></a>
+                                <a href="https://www.instagram.com" target="_blank" rel="noopener" class="teamSocialIcon" aria-label="Instagram Sinta Maharani"><i class="fa-brands fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- team card -->
+                    <!-- team card -->
+                    <div class="teamCard">
+                        <div class="teamAvatar">
+                            <span class="teamInitials">BW</span>
+                            <i class="fa-solid fa-city teamAvatarIcon"></i>
+                        </div>
+                        <div class="teamBody">
+                            <h3 class="teamName">Bagas Wicaksono</h3>
+                            <p class="teamRole">Urban Planner</p>
+                            <p class="teamP">Menilai potensi kawasan, aksesibilitas, dan pertumbuhan nilai properti sebelum lahan dikembangkan.</p>
+                            <div class="teamSocial">
+                                <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="teamSocialIcon" aria-label="LinkedIn Bagas Wicaksono"><i class="fa-brands fa-linkedin-in"></i></a>
+                                <a href="https://www.instagram.com" target="_blank" rel="noopener" class="teamSocialIcon" aria-label="Instagram Bagas Wicaksono"><i class="fa-brands fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- team card -->
+                    <!-- team card -->
+                    <div class="teamCard">
+                        <div class="teamAvatar">
+                            <span class="teamInitials">NK</span>
+                            <i class="fa-solid fa-tree teamAvatarIcon"></i>
+                        </div>
+                        <div class="teamBody">
+                            <h3 class="teamName">Nadia Kusuma</h3>
+                            <p class="teamRole">Landscape Architect</p>
+                            <p class="teamP">Merancang taman dan ruang terbuka yang mendukung gaya hidup sehat serta interaksi antar tetangga.</p>
+                            <div class="teamSocial">
+                                <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="teamSocialIcon" aria-label="LinkedIn Nadia Kusuma"><i class="fa-brands fa-linkedin-in"></i></a>
+                                <a href="https://www.instagram.com" target="_blank" rel="noopener" class="teamSocialIcon" aria-label="Instagram Nadia Kusuma"><i class="fa-brands fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- team card -->
+                </div>
+            </div>
+        </section>
+        <!-- team end -->
+
+        <!-- cta start -->
+        <section class="aboutSection">
+            <div class="container">
+                <div class="ctaBanner">
+                    <span class="ctaGlowOne"></span>
+                    <span class="ctaGlowTwo"></span>
+                    <div class="relative flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+                        <div>
+                            <h2 class="ctaTitle">Siap menemukan rumah untuk cerita baru keluargamu?</h2>
+                            <p class="ctaP">Jelajahi koleksi hunian kami di berbagai kota, atau ngobrol langsung dengan tim Omah untuk menemukan pilihan yang paling sesuai.</p>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-3 shrink-0">
+                            <a href="properties.html" class="btnPrimary">Lihat Properti <i class="fa-solid fa-arrow-right"></i></a>
+                            <a href="contact.html" class="btnGhostLight">Hubungi Kami</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- cta end -->
+    </main>
+
+    <!-- footer part start -->
+    <footer class="footer">
+        <!-- container start -->
+        <div class="container">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
+                <!-- left side -->
+                <a href="index.html" class="left" aria-label="Omah home">
+                    <img src="images/footerLogo.png" alt="Omah logo">
+                </a>
+                <!-- left side -->
+                <!-- right side -->
+                <div class="right">
+                    <div class="flex gap-x-8 lg:gap-x-16">
+                        <!-- footer icons -->
+                        <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram footerIcon"></i></a>
+                        <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f footerIcon"></i></a>
+                        <a href="https://www.tumblr.com" target="_blank" rel="noopener" aria-label="Tumblr"><i class="fa-brands fa-tumblr footerIcon"></i></a>
+                        <a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in footerIcon"></i></a>
+                        <!-- footer icons -->
+                    </div>
+                </div>
+                <!-- right side -->
+            </div>
+        </div>
+        <!-- container end -->
+    </footer>
+    <!-- footer part end -->
+    <script src="js/script.js"></script>
+</body>
+</html>
