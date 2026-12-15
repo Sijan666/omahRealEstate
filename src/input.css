@@ -4,53 +4,71 @@
     --font-Poppins: "Poppins", sans-serif; 
     --shadow-custom: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
 }
-/* common css */
-.container{
-    @apply lg:w-291.5 mx-auto w-[390px]
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    @apply overflow-x-hidden font-Poppins text-[#203239];
 }
 
 /* common css */
+.container{
+    @apply w-full max-w-[1166px] mx-auto px-5 sm:px-6 lg:px-8;
+}
+
 /* header part */
 .header{
-    @apply py-12.5 lg:w-full w-[420px] bg-[#EEEDDE]
+    @apply w-full py-5 lg:py-12.5 bg-[#EEEDDE];
 }
 
 .navLi{
-    @apply cursor-pointer font-Poppins text-[#203239] hover:font-semibold duration-300 relative after:content-[''] after:absolute after:-bottom-1 after:left-1/2 after:-translate-x-1/2 after:w-0 after:h-0.5 after:bg-[#F6762E] after:transition-all after:duration-400 hover:after:w-[60%]
+    @apply inline-block cursor-pointer font-Poppins text-[#203239] hover:font-semibold duration-300 relative after:content-[''] after:absolute after:-bottom-1 after:left-1/2 after:-translate-x-1/2 after:w-0 after:h-0.5 after:bg-[#F6762E] after:transition-all after:duration-300 hover:after:w-[60%]
+}
+
+.navLi.active{
+    @apply font-semibold;
+}
+
+.navLi.active::after{
+    width: 60%;
 }
 /* header part */
-banner part */
+
+/* banner part */
 .banner{
-    @apply pt-47 pb-30 lg:w-full w-[420px]
+    @apply w-full pt-12 pb-16 lg:pt-47 lg:pb-30;
 }
 
 .bannerLeftH1{
-    @apply text-[#203239] font-Poppins font-semibold text-[26px] lg:text-[56px] lg:w-194.25 pb-6
+    @apply text-[#203239] font-Poppins font-semibold text-[28px] sm:text-[36px] lg:text-[56px] leading-tight w-full max-w-[777px] pb-6
 }
 
 .bannerLeftp{
-    @apply text-base font-Poppins text-[#203239]/55 lg:w-137 leading-7.5
+    @apply text-sm sm:text-base font-Poppins text-[#203239]/55 w-full max-w-[548px] leading-7.5
 }
 
 .bannerInput{
-    @apply relative px-10 py-6 bg-white text-base text-[#203239]/55 rounded-[15px] lg:w-127 outline-none
+    @apply relative w-full px-10 py-4 lg:py-6 bg-white text-sm sm:text-base text-[#203239]/55 rounded-[15px] lg:w-[508px] outline-none
 }
 
 .inputBtn{
-    @apply px-9.25 py-6 bg-white text-[#203239]/55 rounded-[15px] cursor-pointer mt-3 lg:mt-0
+    @apply w-full lg:w-auto px-9 py-4 lg:py-6 bg-white text-[#203239]/55 rounded-[15px] cursor-pointer mt-3 sm:mt-0
 }
 /* banner part */
+
 /* service part  */
 .servicePart{
-    @apply py-25
+    @apply py-12 lg:py-25
 }
 
 .serviceTagh3{
-    @apply text-[36px] font-Poppins font-semibold text-[#203239] w-133.25 pb-15.5
+    @apply text-2xl sm:text-3xl lg:text-[36px] font-Poppins font-semibold text-[#203239] w-full max-w-[533px] pb-10 lg:pb-15.5
 }
 
 .services{
-    @apply py-5 pr-4.75 pl-8 rounded-[10px] hover:shadow-custom duration-300 border border-transparent hover:border hover:border-[#EEEDDE]
+    @apply w-full lg:flex-1 py-5 pr-4.75 pl-8 rounded-[10px] hover:shadow-custom duration-300 border border-transparent hover:border hover:border-[#EEEDDE]
 }
 
 .serviceInside{
@@ -66,16 +84,17 @@ banner part */
 }
 
 .serviceP{
-    @apply text-base font-Poppins text-[#203239]/55 w-58.75 pt-2 pb-12 h-37.5
+    @apply text-sm sm:text-base font-Poppins text-[#203239]/55 w-full lg:max-w-[235px] pt-2 pb-8 lg:h-[150px] leading-7
 }
 
 .serviceBtn{
-    @apply text-[#203239] font-Poppins font-medium text-base cursor-pointer
+    @apply text-[#203239] font-Poppins font-medium text-sm sm:text-base cursor-pointer
 }
 /* service part  */
+
 /* favorit part */
 .favorit{
-    @apply py-17 bg-[#EEEDDE]
+    @apply py-12 lg:py-17 bg-[#EEEDDE]
 }
 
 .favoritTitleh4{
@@ -83,24 +102,25 @@ banner part */
 }
 
 .favoritTitle{
-    @apply font-Poppins font-semibold text-[36px] text-[#203239] pt-2
+    @apply font-Poppins font-semibold text-2xl sm:text-3xl lg:text-[36px] text-[#203239] pt-2
 }
 
 .favoTexth3{
-    @apply text-[36px] font-Poppins font-semibold text-[#203239] w-126.75
+    @apply text-2xl sm:text-3xl lg:text-[36px] font-Poppins font-semibold text-[#203239] w-full max-w-[507px]
 }
 
 .favoTextp{
-    @apply text-base font-Poppins text-[#203239] w-142.5 pt-6 pb-12 leading-7.5
+    @apply text-sm sm:text-base font-Poppins text-[#203239] w-full max-w-[570px] pt-6 pb-8 lg:pb-12 leading-7.5
 }
 
 .favoBtn{
-    @apply px-10.25 py-3.25 text-[#203239] font-Poppins font-semibold text-base rounded-[10px] border-2 border-[#203239] hover:bg-[#203239] duration-300 cursor-pointer hover:text-white
+    @apply px-6 py-3 lg:px-10.25 lg:py-3.25 text-[#203239] font-Poppins font-semibold text-sm sm:text-base rounded-[10px] border-2 border-[#203239] hover:bg-[#203239] duration-300 cursor-pointer hover:text-white whitespace-nowrap
 }
 /* favorit part */
+
 /* berbagai part */
 .berbagai{
-    @apply py-17
+    @apply py-12 lg:py-17
 }
 
 .berbagaiTitleh4{
@@ -108,28 +128,29 @@ banner part */
 }
 
 .berbagaiTitleh3{
-    @apply font-Poppins font-semibold text-[36px] text-[#203239] pt-2
+    @apply font-Poppins font-semibold text-2xl sm:text-3xl lg:text-[36px] text-[#203239] pt-2
 }
 
 .berbagaiCardh4{
-    @apply pt-4 pb-2 text-[24px] font-medium text-[#203239] font-Poppins
+    @apply pt-4 pb-2 text-lg lg:text-[24px] font-medium text-[#203239] font-Poppins
 }
 
 .berbagaiCardp{
-    @apply text-[#203239] text-base font-Poppins leading-7.5 w-89
+    @apply text-sm sm:text-base text-[#203239] font-Poppins leading-7.5 w-full
 }
 /* berbagai part */
+
 /* contact part */
 .contact{
-    @apply py-12 bg-[#EEEDDE]
+    @apply py-10 lg:py-12 bg-[#EEEDDE]
 }
 
 .contactTitle{
-    @apply font-Poppins font-semibold text-[36px] text-[#203239]
+    @apply font-Poppins font-semibold text-2xl sm:text-3xl lg:text-[36px] text-[#203239]
 }
 
 .contactCard{
-    @apply px-10.25 py-6.25 bg-white rounded-[10px]
+    @apply w-full px-6 py-6 lg:px-10.25 lg:py-6.25 bg-white rounded-[10px]
 }
 
 .contactCardh5{
@@ -137,7 +158,7 @@ banner part */
 }
 
 .contactCardp{
-    @apply text-base text-[#203239] font-Poppins pt-2
+    @apply text-sm sm:text-base text-[#203239] font-Poppins pt-2
 }
 
 .contactBtn{
@@ -145,15 +166,695 @@ banner part */
 }
 
 .contactRightH3{
-    @apply font-Poppins font-semibold text-[36px] text-[#203239]
+    @apply font-Poppins font-semibold text-2xl sm:text-3xl lg:text-[36px] text-[#203239]
 }
 /* contact part */
+
 /* footer part */
 .footer{
-    @apply py-7.75 bg-[#203239]
+    @apply py-6 lg:py-7.75 bg-[#203239]
 }
 
 .footerIcon{
-    @apply text-white cursor-pointer
+    @apply text-white cursor-pointer text-xl lg:text-base hover:text-[#FF7527] duration-300
 }
-/* footer part
+/* footer part */
+
+/* shared headings & buttons */
+.sectionTag{
+    @apply font-Poppins text-[#FF7527] font-medium text-sm lg:text-base uppercase tracking-[0.18em]
+}
+
+.sectionTitle{
+    @apply font-Poppins font-semibold text-2xl sm:text-3xl lg:text-[36px] text-[#203239] pt-2 leading-tight
+}
+
+.sectionDesc{
+    @apply font-Poppins text-sm sm:text-base text-[#203239]/55 leading-7.5
+}
+
+.btnPrimary{
+    @apply inline-flex items-center justify-center gap-x-2.5 px-6 py-3 lg:px-8 lg:py-3.5 bg-[#FF7527] text-white font-Poppins font-semibold text-sm sm:text-base rounded-[10px] hover:bg-[#203239] duration-300 cursor-pointer
+}
+
+.btnDark{
+    @apply inline-flex items-center justify-center gap-x-2.5 px-6 py-3 lg:px-8 lg:py-3.5 bg-[#203239] text-white font-Poppins font-semibold text-sm sm:text-base rounded-[10px] hover:bg-[#FF7527] duration-300 cursor-pointer
+}
+
+.btnGhost{
+    @apply inline-flex items-center justify-center gap-x-2.5 px-6 py-3 lg:px-8 lg:py-3.5 border-2 border-[#203239] text-[#203239] font-Poppins font-semibold text-sm sm:text-base rounded-[10px] hover:bg-[#203239] hover:text-white duration-300 cursor-pointer
+}
+
+.btnGhostLight{
+    @apply inline-flex items-center justify-center gap-x-2.5 px-6 py-3 lg:px-8 lg:py-3.5 border-2 border-white/60 text-white font-Poppins font-semibold text-sm sm:text-base rounded-[10px] hover:bg-white hover:text-[#203239] duration-300 cursor-pointer
+}
+
+/* page header */
+.pageHeader{
+    @apply w-full bg-[#EEEDDE] pt-12 pb-28 sm:pt-16 lg:pt-24 lg:pb-36
+}
+
+.pageHeaderH1{
+    @apply text-[#203239] font-Poppins font-semibold text-[32px] sm:text-[42px] lg:text-[56px] leading-[1.15] max-w-[820px]
+}
+
+.pageHeaderP{
+    @apply text-sm sm:text-base font-Poppins text-[#203239]/55 leading-7.5 max-w-[640px] pt-5
+}
+
+.breadcrumb{
+    @apply flex flex-wrap items-center gap-x-2 gap-y-1 font-Poppins text-xs sm:text-sm text-[#203239]/55 pt-6
+}
+
+.breadcrumbLink{
+    @apply hover:text-[#FF7527] duration-300
+}
+
+.breadcrumbCurrent{
+    @apply text-[#FF7527] font-medium
+}
+
+.breadcrumbSep{
+    @apply text-[#203239]/30
+}
+
+/* shared section spacing */
+.aboutSection{
+    @apply py-14 lg:py-24
+}
+
+.aboutSectionAlt{
+    @apply py-14 lg:py-24 bg-[#EEEDDE]
+}
+
+.contactSection{
+    @apply py-14 lg:py-24
+}
+
+.contactSectionAlt{
+    @apply py-14 lg:py-24 bg-[#EEEDDE]
+}
+
+.propertiesSection{
+    @apply py-12 lg:py-16
+}
+
+/* about story */
+.aboutImgWrap{
+    @apply relative pb-8
+}
+
+.aboutImg{
+    @apply w-full h-[320px] sm:h-[420px] lg:h-[520px] object-cover rounded-[20px]
+}
+
+.aboutBadge{
+    @apply absolute bottom-0 right-0 sm:right-4 bg-white rounded-[15px] shadow-custom px-4 py-4 flex items-center gap-x-4 max-w-[280px]
+}
+
+.aboutBadgeImg{
+    @apply w-16 h-16 object-cover rounded-[10px] shrink-0
+}
+
+.aboutBadgeH5{
+    @apply font-Poppins font-semibold text-sm text-[#203239]
+}
+
+.aboutBadgeP{
+    @apply font-Poppins text-xs text-[#203239]/55 pt-1 leading-5
+}
+
+.aboutP{
+    @apply font-Poppins text-sm sm:text-base text-[#203239]/60 leading-7.5 pt-5
+}
+
+.aboutCheck{
+    @apply flex items-start gap-x-3 font-Poppins text-sm sm:text-base text-[#203239] font-medium
+}
+
+.aboutCheckIcon{
+    @apply mt-0.5 w-6 h-6 shrink-0 rounded-full bg-[#FF7527]/10 text-[#FF7527] flex items-center justify-center text-xs
+}
+
+.missionCard{
+    @apply bg-white rounded-[15px] p-6 lg:p-8 border border-[#EEEDDE] hover:shadow-custom duration-300 h-full
+}
+
+.missionIcon{
+    @apply w-12 h-12 rounded-[10px] bg-[#EEEDDE] text-[#FF7527] flex items-center justify-center text-xl mb-5
+}
+
+.missionTitle{
+    @apply font-Poppins font-semibold text-lg text-[#203239]
+}
+
+.missionP{
+    @apply font-Poppins text-sm text-[#203239]/55 leading-7 pt-3
+}
+
+/* stats */
+.statsBar{
+    @apply bg-[#203239] rounded-[20px] px-6 py-10 sm:px-10 lg:px-14 lg:py-14 grid grid-cols-2 lg:grid-cols-4 gap-y-10 gap-x-6
+}
+
+.statItem{
+    @apply text-center lg:text-left
+}
+
+.statNumber{
+    @apply font-Poppins font-semibold text-[32px] sm:text-[40px] lg:text-[46px] text-[#FF7527] leading-none
+}
+
+.statLabel{
+    @apply font-Poppins text-xs sm:text-sm lg:text-base text-white/70 pt-3
+}
+
+@media (min-width: 1024px) {
+    .statItem + .statItem {
+        border-left: 1px solid rgba(255, 255, 255, 0.12);
+    }
+}
+
+/* why choose us */
+.whyCard{
+    @apply bg-white rounded-[15px] p-6 lg:p-8 border border-[#EEEDDE] hover:shadow-custom hover:-translate-y-1 duration-300 h-full
+}
+
+.whyIcon{
+    @apply w-14 h-14 rounded-[12px] bg-[#EEEDDE] text-[#FF7527] flex items-center justify-center text-2xl mb-5
+}
+
+.whyTitle{
+    @apply font-Poppins font-semibold text-lg text-[#203239]
+}
+
+.whyP{
+    @apply font-Poppins text-sm sm:text-base text-[#203239]/55 leading-7 pt-3
+}
+
+/* team */
+.teamCard{
+    @apply bg-white rounded-[15px] overflow-hidden border border-[#EEEDDE] hover:shadow-custom hover:-translate-y-1 duration-300 h-full flex flex-col
+}
+
+.teamAvatar{
+    @apply w-full h-52 sm:h-56 bg-[#203239] flex flex-col items-center justify-center gap-y-2 relative overflow-hidden
+}
+
+.teamAvatar::before{
+    content: "";
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    border-radius: 9999px;
+    background: rgba(255, 117, 39, 0.16);
+    top: -70px;
+    right: -50px;
+}
+
+.teamAvatar::after{
+    content: "";
+    position: absolute;
+    width: 130px;
+    height: 130px;
+    border-radius: 9999px;
+    background: rgba(255, 255, 255, 0.05);
+    bottom: -60px;
+    left: -40px;
+}
+
+.teamInitials{
+    @apply relative font-Poppins font-semibold text-[42px] text-white leading-none
+}
+
+.teamAvatarIcon{
+    @apply relative text-[#FF7527] text-lg
+}
+
+.teamBody{
+    @apply p-6 flex flex-col flex-1
+}
+
+.teamName{
+    @apply font-Poppins font-semibold text-lg text-[#203239]
+}
+
+.teamRole{
+    @apply font-Poppins text-sm font-medium text-[#FF7527] pt-1
+}
+
+.teamP{
+    @apply font-Poppins text-sm text-[#203239]/55 leading-6.5 pt-3
+}
+
+.teamSocial{
+    @apply mt-4 flex items-center gap-x-3 pt-4 border-t border-[#EEEDDE]
+}
+
+.teamSocialIcon{
+    @apply w-8 h-8 rounded-full bg-[#EEEDDE] text-[#203239] hover:bg-[#FF7527] hover:text-white duration-300 flex items-center justify-center text-xs
+}
+
+/* cta banner */
+.ctaBanner{
+    @apply relative overflow-hidden bg-[#203239] rounded-[20px] px-6 py-12 sm:px-10 lg:px-16 lg:py-16
+}
+
+.ctaGlowOne{
+    @apply absolute -top-24 -right-20 w-72 h-72 rounded-full bg-[#FF7527]/20 blur-3xl pointer-events-none
+}
+
+.ctaGlowTwo{
+    @apply absolute -bottom-28 -left-16 w-64 h-64 rounded-full bg-white/5 blur-3xl pointer-events-none
+}
+
+.ctaTitle{
+    @apply relative font-Poppins font-semibold text-2xl sm:text-3xl lg:text-[40px] text-white leading-tight max-w-[680px]
+}
+
+.ctaP{
+    @apply relative font-Poppins text-sm sm:text-base text-white/70 leading-7.5 pt-4 max-w-[600px]
+}
+
+/* properties filter */
+.filterBar{
+    @apply relative z-20 bg-white rounded-[15px] shadow-custom p-5 sm:p-6 lg:p-8 -mt-16 sm:-mt-20 lg:-mt-24
+}
+
+.filterField{
+    @apply flex flex-col gap-y-2
+}
+
+.filterLabel{
+    @apply font-Poppins text-xs sm:text-sm font-medium text-[#203239]
+}
+
+.filterControl{
+    @apply w-full px-4 py-3 rounded-[10px] border border-[#203239]/15 bg-[#EEEDDE]/35 text-sm font-Poppins text-[#203239] outline-none focus:border-[#FF7527] focus:ring-2 focus:ring-[#FF7527]/20 duration-300
+}
+
+.filterActions{
+    @apply flex flex-col sm:flex-row gap-3
+}
+
+.filterBtn{
+    @apply inline-flex items-center justify-center gap-x-2 px-5 py-3 rounded-[10px] bg-[#203239] text-white text-sm font-Poppins font-semibold hover:bg-[#FF7527] duration-300 cursor-pointer
+}
+
+.filterReset{
+    @apply inline-flex items-center justify-center gap-x-2 px-5 py-3 rounded-[10px] border border-[#203239]/20 text-[#203239] text-sm font-Poppins font-semibold hover:border-[#FF7527] hover:text-[#FF7527] duration-300 cursor-pointer
+}
+
+/* featured property */
+.featuredBanner{
+    @apply relative overflow-hidden bg-[#203239] rounded-[20px] grid grid-cols-1 lg:grid-cols-2
+}
+
+.featuredContent{
+    @apply relative z-10 p-6 sm:p-10 lg:p-14 flex flex-col justify-center
+}
+
+.featuredTag{
+    @apply inline-flex self-start items-center gap-x-2 bg-[#FF7527] text-white text-xs font-Poppins font-semibold px-3 py-1.5 rounded-full
+}
+
+.featuredTitle{
+    @apply font-Poppins font-semibold text-2xl sm:text-3xl lg:text-[38px] text-white leading-tight pt-5 max-w-[460px]
+}
+
+.featuredP{
+    @apply font-Poppins text-sm sm:text-base text-white/65 leading-7.5 pt-4 max-w-[460px]
+}
+
+.featuredPrice{
+    @apply font-Poppins font-semibold text-xl sm:text-2xl text-[#FF7527] pt-5
+}
+
+.featuredMeta{
+    @apply flex flex-wrap gap-x-6 gap-y-3 pt-5
+}
+
+.featuredMetaItem{
+    @apply flex items-center gap-x-2 font-Poppins text-sm text-white/80
+}
+
+.featuredActions{
+    @apply flex flex-col sm:flex-row gap-3 pt-7
+}
+
+.featuredImgWrap{
+    @apply relative min-h-[280px] sm:min-h-[360px] lg:min-h-full
+}
+
+.featuredImg{
+    @apply absolute inset-0 w-full h-full object-cover
+}
+
+/* property cards */
+.propGrid{
+    @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8
+}
+
+.propCard{
+    @apply bg-white rounded-[15px] overflow-hidden border border-[#EEEDDE] hover:shadow-custom hover:-translate-y-1 duration-300 flex flex-col h-full
+}
+
+.propImgWrap{
+    @apply relative overflow-hidden
+}
+
+.propImg{
+    @apply w-full h-56 sm:h-60 object-cover transition-transform duration-500
+}
+
+.propCard:hover .propImg{
+    transform: scale(1.05);
+}
+
+.propBadge{
+    @apply absolute top-4 left-4 bg-[#FF7527] text-white text-xs font-Poppins font-semibold px-3 py-1.5 rounded-full
+}
+
+.propBadgeDark{
+    @apply absolute top-4 left-4 bg-[#203239] text-white text-xs font-Poppins font-semibold px-3 py-1.5 rounded-full
+}
+
+.propType{
+    @apply absolute bottom-4 left-4 bg-white/90 text-[#203239] text-xs font-Poppins font-medium px-3 py-1.5 rounded-full
+}
+
+.propBody{
+    @apply p-5 lg:p-6 flex flex-col flex-1
+}
+
+.propTitle{
+    @apply font-Poppins font-semibold text-lg lg:text-xl text-[#203239] leading-snug
+}
+
+.propAddr{
+    @apply flex items-start gap-x-2 font-Poppins text-sm text-[#203239]/55 leading-6 pt-2
+}
+
+.propAddr i{
+    @apply text-[#FF7527] mt-1 text-xs
+}
+
+.propPrice{
+    @apply font-Poppins font-semibold text-lg lg:text-[22px] text-[#FF7527] pt-4
+}
+
+.propMeta{
+    @apply flex flex-wrap items-center gap-x-4 gap-y-2 pt-4 pb-5 mt-1 border-b border-[#EEEDDE]
+}
+
+.propMetaItem{
+    @apply flex items-center gap-x-2 font-Poppins text-sm text-[#203239]/70
+}
+
+.propMetaItem i{
+    @apply text-[#FF7527] text-sm
+}
+
+.propActions{
+    @apply flex items-center justify-between gap-3 pt-5 mt-auto
+}
+
+.propDetailBtn{
+    @apply inline-flex items-center gap-x-2 font-Poppins font-semibold text-sm text-[#203239] hover:text-[#FF7527] duration-300 cursor-pointer
+}
+
+.propBookBtn{
+    @apply px-4 py-2.5 rounded-[8px] bg-[#203239] text-white text-sm font-Poppins font-semibold hover:bg-[#FF7527] duration-300
+}
+
+/* results & empty state */
+.resultBar{
+    @apply flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 pb-6 lg:pb-8
+}
+
+.resultText{
+    @apply font-Poppins text-sm text-[#203239]/60
+}
+
+.resultText strong{
+    @apply text-[#203239] font-semibold
+}
+
+.emptyState{
+    @apply hidden flex-col items-center text-center bg-[#EEEDDE]/50 border border-dashed border-[#203239]/20 rounded-[15px] px-6 py-16
+}
+
+.emptyState.isVisible{
+    @apply flex
+}
+
+.emptyIcon{
+    @apply w-16 h-16 rounded-full bg-white text-[#FF7527] flex items-center justify-center text-2xl mb-5
+}
+
+.emptyTitle{
+    @apply font-Poppins font-semibold text-xl text-[#203239]
+}
+
+.emptyP{
+    @apply font-Poppins text-sm text-[#203239]/55 leading-6.5 pt-2 max-w-[420px]
+}
+
+/* pagination / load more */
+.loadMoreWrap{
+    @apply flex justify-center pt-10 lg:pt-12
+}
+
+.loadMoreBtn{
+    @apply inline-flex items-center justify-center gap-x-2 px-7 py-3.5 rounded-[10px] border-2 border-[#203239] text-[#203239] font-Poppins font-semibold text-sm sm:text-base hover:bg-[#203239] hover:text-white duration-300 cursor-pointer
+}
+
+.loadMoreBtn.isHidden{
+    @apply hidden
+}
+
+.pageBtn{
+    @apply w-10 h-10 rounded-[8px] flex items-center justify-center font-Poppins text-sm font-medium border border-[#203239]/20 text-[#203239] hover:bg-[#203239] hover:text-white duration-300 cursor-pointer
+}
+
+.pageBtnActive{
+    @apply bg-[#203239] text-white border-[#203239]
+}
+
+/* property modal */
+.propModal{
+    @apply fixed inset-0 z-[100] bg-[#203239]/70 backdrop-blur-sm flex items-center justify-center p-4 opacity-0 invisible pointer-events-none transition-all duration-300
+}
+
+.propModal.propModalOpen{
+    @apply opacity-100 visible pointer-events-auto
+}
+
+.propModalBox{
+    @apply relative bg-white rounded-[20px] w-full max-w-[920px] max-h-[90vh] overflow-y-auto grid grid-cols-1 md:grid-cols-2 shadow-custom
+}
+
+.propModalClose{
+    @apply absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white/90 text-[#203239] hover:bg-[#FF7527] hover:text-white duration-300 flex items-center justify-center cursor-pointer
+}
+
+.propModalImgWrap{
+    @apply relative h-64 md:h-auto md:min-h-[560px]
+}
+
+.propModalImg{
+    @apply absolute inset-0 w-full h-full object-cover
+}
+
+.propModalBody{
+    @apply p-6 sm:p-8 lg:p-10
+}
+
+.propModalTag{
+    @apply inline-flex items-center gap-x-2 bg-[#EEEDDE] text-[#203239] text-xs font-Poppins font-semibold px-3 py-1.5 rounded-full
+}
+
+.propModalTitle{
+    @apply font-Poppins font-semibold text-2xl lg:text-[30px] text-[#203239] pt-4 leading-tight
+}
+
+.propModalAddr{
+    @apply flex items-start gap-x-2 font-Poppins text-sm text-[#203239]/55 leading-6 pt-2
+}
+
+.propModalAddr i{
+    @apply text-[#FF7527] mt-1 text-xs
+}
+
+.propModalPrice{
+    @apply font-Poppins font-semibold text-2xl text-[#FF7527] pt-4
+}
+
+.propModalP{
+    @apply font-Poppins text-sm text-[#203239]/60 leading-7 pt-4
+}
+
+.propModalMeta{
+    @apply grid grid-cols-2 gap-3 pt-5
+}
+
+.propModalMetaItem{
+    @apply flex items-center gap-x-3 bg-[#EEEDDE]/60 rounded-[10px] px-4 py-3 font-Poppins text-sm text-[#203239]
+}
+
+.propModalMetaItem i{
+    @apply text-[#FF7527]
+}
+
+.propModalActions{
+    @apply flex flex-col sm:flex-row gap-3 pt-6
+}
+
+/* contact cards */
+.contactInfoGrid{
+    @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6
+}
+
+.contactInfoCard{
+    @apply bg-white rounded-[15px] p-6 border border-[#EEEDDE] hover:shadow-custom hover:-translate-y-1 duration-300 h-full flex flex-col
+}
+
+.contactInfoIcon{
+    @apply w-14 h-14 rounded-[12px] bg-[#EEEDDE] text-[#FF7527] flex items-center justify-center text-2xl mb-5
+}
+
+.contactInfoTitle{
+    @apply font-Poppins font-semibold text-lg text-[#203239]
+}
+
+.contactInfoValue{
+    @apply font-Poppins text-sm sm:text-base text-[#203239]/70 leading-6.5 pt-2 break-words
+}
+
+.contactInfoNote{
+    @apply font-Poppins text-xs text-[#203239]/45 pt-2
+}
+
+.contactInfoLink{
+    @apply inline-flex items-center gap-x-2 font-Poppins text-sm font-semibold text-[#FF7527] hover:text-[#203239] duration-300 pt-4 mt-auto
+}
+
+/* inquiry form */
+.inquiryForm{
+    @apply bg-white rounded-[20px] p-6 sm:p-8 lg:p-10 shadow-custom
+}
+
+.formGrid{
+    @apply grid grid-cols-1 sm:grid-cols-2 gap-5
+}
+
+.formGroup{
+    @apply flex flex-col gap-y-2
+}
+
+.formGroupFull{
+    @apply sm:col-span-2
+}
+
+.formLabel{
+    @apply font-Poppins text-sm font-medium text-[#203239]
+}
+
+.formRequired{
+    @apply text-[#FF7527]
+}
+
+.formControl{
+    @apply w-full px-4 py-3.5 rounded-[10px] border border-[#203239]/15 bg-[#EEEDDE]/30 text-sm font-Poppins text-[#203239] placeholder:text-[#203239]/35 outline-none focus:border-[#FF7527] focus:ring-2 focus:ring-[#FF7527]/20 duration-300
+}
+
+.formTextarea{
+    @apply w-full px-4 py-3.5 rounded-[10px] border border-[#203239]/15 bg-[#EEEDDE]/30 text-sm font-Poppins text-[#203239] placeholder:text-[#203239]/35 outline-none focus:border-[#FF7527] focus:ring-2 focus:ring-[#FF7527]/20 duration-300 min-h-[140px] resize-y
+}
+
+.formControl.isInvalid,
+.formTextarea.isInvalid{
+    @apply border-[#DC2626] focus:border-[#DC2626] focus:ring-[#DC2626]/20
+}
+
+.formErrorMsg{
+    @apply hidden font-Poppins text-xs text-[#DC2626]
+}
+
+.formErrorMsg.isVisible{
+    @apply block
+}
+
+.formSuccess{
+    @apply hidden items-start gap-x-3 bg-[#ECFDF5] border border-[#10B981]/30 text-[#047857] rounded-[10px] px-4 py-3.5 font-Poppins text-sm leading-6
+}
+
+.formSuccess.isVisible{
+    @apply flex
+}
+
+.formSubmit{
+    @apply inline-flex items-center justify-center gap-x-2 px-7 py-3.5 rounded-[10px] bg-[#FF7527] text-white font-Poppins font-semibold text-sm sm:text-base hover:bg-[#203239] duration-300 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed
+}
+
+/* map & office */
+.mapWrap{
+    @apply bg-white rounded-[20px] p-2 border border-[#EEEDDE] shadow-custom
+}
+
+.mapFrame{
+    @apply w-full h-[320px] lg:h-[420px] rounded-[15px] border-0 block
+}
+
+.officeCard{
+    @apply bg-white rounded-[20px] p-6 sm:p-8 border border-[#EEEDDE]
+}
+
+.officeHours{
+    @apply mt-6 pt-6 border-t border-[#EEEDDE] flex flex-col gap-y-3
+}
+
+.officeHoursRow{
+    @apply flex items-center justify-between gap-4 font-Poppins text-sm text-[#203239]/65
+}
+
+.officeHoursRow strong{
+    @apply text-[#203239] font-medium
+}
+
+/* faq */
+.faqList{
+    @apply flex flex-col gap-4
+}
+
+.faqItem{
+    @apply bg-white rounded-[12px] border border-[#EEEDDE] overflow-hidden transition-all duration-300
+}
+
+.faqQuestion{
+    @apply w-full flex items-center justify-between gap-4 text-left px-5 py-5 lg:px-6 font-Poppins font-medium text-sm sm:text-base text-[#203239] cursor-pointer
+}
+
+.faqIcon{
+    @apply text-[#FF7527] transition-transform duration-300 shrink-0
+}
+
+.faqAnswer{
+    @apply max-h-0 overflow-hidden transition-all duration-300
+}
+
+.faqAnswerInner{
+    @apply px-5 pb-5 lg:px-6 font-Poppins text-sm text-[#203239]/60 leading-7
+}
+
+.faqItem.faqActive{
+    @apply border-[#FF7527]/40 shadow-custom
+}
+
+.faqItem.faqActive .faqIcon{
+    transform: rotate(45deg);
+}
+
+.faqItem.faqActive .faqAnswer{
+    max-height: 500px;
+}
