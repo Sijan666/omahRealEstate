@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jelajahi koleksi properti Omah di Surabaya, Jakarta, Tangerang, Bandung, dan kota lainnya. Filter berdasarkan lokasi, tipe, dan harga.">
+    <title>Properti | Omah</title>
+    <!-- google fonts start here -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- google fonts end here -->
+    <!-- all css link here -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="src/output.css">
+    <!-- all css link here -->
+</head>
+<body>
+    <!-- header start here -->
+    <header class="header">
+        <!-- container start -->
+        <div class="container relative">
+            <div class="flex items-center justify-between">
+                <!-- header logo -->
+                <a href="index.html" class="logo" aria-label="Omah home">
+                    <img src="images/logo.png" alt="Omah logo">
+                </a>
+                <!-- header logo -->
+                <!-- mobile menu button -->
+                <button id="navToggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navMenu" class="lg:hidden text-[#203239] text-2xl cursor-pointer">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </button>
+                <!-- mobile menu button -->
+                <!-- nav start here -->
+                <nav id="navMenu" class="hidden lg:block absolute lg:static left-0 right-0 top-full z-40 bg-[#EEEDDE] lg:bg-transparent px-5 pb-5 pt-2 lg:p-0">
+                    <ul class="flex flex-col gap-y-3 lg:flex-row lg:gap-x-25">
+                        <li><a href="index.html" class="navLi">Home</a></li>
+                        <li><a href="about.html" class="navLi">About</a></li>
+                        <li><a href="properties.html" class="navLi active" aria-current="page">Properties</a></li>
+                        <li><a href="contact.html" class="navLi">Contact</a></li>
+                    </ul>
+                </nav>
+                <!-- nav end here -->
+            </div>
+        </div>
+        <!-- container end -->
+    </header>
+    <!-- header end here -->
+
+    <main>
+        <!-- page header start -->
+        <section class="pageHeader">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="index.html" class="breadcrumbLink">Home</a>
+                    <span class="breadcrumbSep">/</span>
+                    <span class="breadcrumbCurrent">Properties</span>
+                </nav>
+                <h1 class="pageHeaderH1 pt-5">Temukan Properti yang Tepat untuk Keluargamu</h1>
+                <p class="pageHeaderP">Telusuri hunian pilihan Omah di berbagai kota. Gunakan filter lokasi, tipe properti, dan rentang harga untuk menemukan rumah yang paling sesuai dengan kebutuhanmu.</p>
+            </div>
+        </section>
+        <!-- page header end -->
+
+        <!-- filter bar start -->
+        <section class="relative z-20">
+            <div class="container">
+                <div class="filterBar">
+                    <form id="filterForm" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-4" novalidate>
+                        <!-- search -->
+                        <div class="filterField sm:col-span-2 lg:col-span-3">
+                            <label for="searchInput" class="filterLabel">Cari Properti</label>
+                            <div class="relative">
+                                <input id="searchInput" type="search" class="filterControl pl-10" placeholder="Nama properti atau kota">
+                                <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-[#203239]/40 text-sm"></i>
+                            </div>
+                        </div>
+                        <!-- search -->
+                        <!-- location -->
+                        <div class="filterField sm:col-span-1 lg:col-span-2">
+                            <label for="locationFilter" class="filterLabel">Lokasi</label>
+                            <select id="locationFilter" class="filterControl">
+                                <option value="all">Semua Lokasi</option>
+                                <option value="Surabaya">Surabaya</option>
+                                <option value="Jakarta">Jakarta</option>
+                                <option value="Tangerang">Tangerang</option>
+                                <option value="Bandung">Bandung</option>
+                            </select>
+                        </div>
+                        <!-- location -->
+                        <!-- type -->
+                        <div class="filterField sm:col-span-1 lg:col-span-2">
+                            <label for="typeFilter" class="filterLabel">Tipe Properti</label>
+                            <select id="typeFilter" class="filterControl">
+                                <option value="all">Semua Tipe</option>
+                                <option value="Rumah">Rumah</option>
+                                <option value="Apartemen">Apartemen</option>
+                                <option value="Townhouse">Townhouse</option>
+                                <option value="Villa">Villa</option>
+                            </select>
+                        </div>
+                        <!-- type -->
+                        <!-- price -->
+                        <div class="filterField sm:col-span-1 lg:col-span-2">
+                            <label for="priceFilter" class="filterLabel">Rentang Harga</label>
+                            <select id="priceFilter" class="filterControl">
+                                <option value="all">Semua Harga</option>
+                                <option value="under1">Di bawah Rp 1 Miliar</option>
+                                <option value="1to2">Rp 1 - 2 Miliar</option>
+                                <option value="2to5">Rp 2 - 5 Miliar</option>
+                                <option value="above5">Di atas Rp 5 Miliar</option>
+                            </select>
+                        </div>
+                        <!-- price -->
+                        <!-- actions -->
+                        <div class="filterField sm:col-span-1 lg:col-span-3">
+                            <span class="filterLabel hidden sm:block">&nbsp;</span>
+                            <div class="filterActions">
+                                <button type="submit" class="filterBtn flex-1"><i class="fa-solid fa-filter"></i> Filter</button>
+                                <button type="button" id="resetFilter" class="filterReset" aria-label="Reset filter"><i class="fa-solid fa-rotate-left"></i> Reset</button>
+                            </div>
+                        </div>
+                        <!-- actions -->
+                    </form>
+                </div>
+            </div>
+        </section>
+        <!-- filter bar end -->
+
+        <!-- featured property start -->
+        <section class="pt-10 lg:pt-16">
+            <div class="container">
+                <div class="featuredBanner">
+                    <div class="featuredContent">
+                        <span class="featuredTag"><i class="fa-solid fa-star"></i> Favorit Bulan Ini</span>
+                        <h2 class="featuredTitle">South Grove Residence, Jakarta Selatan</h2>
+                        <p class="featuredP">Townhouse modern dengan taman privat, ruang keluarga lapang, dan akses langsung ke area komersial Cilandak. Cocok untuk keluarga yang menginginkan ketenangan di tengah kota.</p>
+                        <p class="featuredPrice">Rp 3,8 Miliar</p>
+                        <div class="featuredMeta">
+                            <span class="featuredMetaItem"><i class="fa-solid fa-bed"></i> 4 Kamar Tidur</span>
+                            <span class="featuredMetaItem"><i class="fa-solid fa-bath"></i> 4 Kamar Mandi</span>
+                            <span class="featuredMetaItem"><i class="fa-solid fa-ruler-combined"></i> 280 m&sup2;</span>
+                        </div>
+                        <div class="featuredActions">
+                            <button type="button" class="btnPrimary featuredDetailBtn" data-id="3">Lihat Detail <i class="fa-solid fa-arrow-right"></i></button>
+                            <a href="#koleksi" class="btnGhostLight">Jelajahi Koleksi</a>
+                        </div>
+                    </div>
+                    <div class="featuredImgWrap">
+                        <img src="images/b3.png" alt="South Grove Residence Jakarta Selatan" class="featuredImg">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- featured property end -->
+
+        <!-- property collection start -->
+        <section id="koleksi" class="propertiesSection">
+            <div class="container">
+                <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 pb-8">
+                    <div>
+                        <p class="sectionTag">Koleksi Kami</p>
+                        <h2 class="sectionTitle">Residen Berbagai Kota</h2>
+                    </div>
+                    <p class="sectionDesc max-w-[420px]">Hunian siap huni dengan spesifikasi jelas, lokasi terpilih, dan pendampingan hingga serah terima.</p>
+                </div>
+                <div class="resultBar">
+                    <p class="resultText" aria-live="polite">Menampilkan <strong id="shownCount">0</strong> dari <strong id="totalCount">0</strong> properti</p>
+                    <a href="contact.html" class="inline-flex items-center gap-x-2 font-Poppins text-sm font-semibold text-[#203239] hover:text-[#FF7527] duration-300">Butuh bantuan memilih? <span class="text-[#FF7527]">Hubungi kami</span> <i class="fa-solid fa-arrow-right text-xs"></i></a>
+                </div>
+                <!-- grid -->
+                <div id="propertyGrid" class="propGrid"></div>
+                <!-- grid -->
+                <!-- empty state -->
+                <div id="emptyState" class="emptyState">
+                    <div class="emptyIcon"><i class="fa-solid fa-house-circle-xmark"></i></div>
+                    <h3 class="emptyTitle">Properti tidak ditemukan</h3>
+                    <p class="emptyP">Coba ubah kata kunci atau reset filter untuk melihat koleksi hunian Omah lainnya.</p>
+                    <button type="button" id="emptyReset" class="btnDark mt-5">Reset Filter</button>
+                </div>
+                <!-- empty state -->
+                <div class="loadMoreWrap">
+                    <button type="button" id="loadMoreBtn" class="loadMoreBtn">Muat Lebih Banyak <i class="fa-solid fa-chevron-down"></i></button>
+                </div>
+            </div>
+        </section>
+        <!-- property collection end -->
+
+        <!-- cta start -->
+        <section class="pb-14 lg:pb-24">
+            <div class="container">
+                <div class="ctaBanner">
+                    <span class="ctaGlowOne"></span>
+                    <span class="ctaGlowTwo"></span>
+                    <div class="relative flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+                        <div>
+                            <h2 class="ctaTitle">Belum menemukan properti yang cocok?</h2>
+                            <p class="ctaP">Ceritakan kebutuhan dan budgetmu, tim Omah akan bantu menyusun shortlist hunian yang paling sesuai.</p>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-3 shrink-0">
+                            <a href="contact.html" class="btnPrimary">Konsultasi Gratis <i class="fa-solid fa-arrow-right"></i></a>
+                            <a href="https://wa.me/6281232936733" target="_blank" rel="noopener" class="btnGhostLight"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- cta end -->
+    </main>
+
+    <!-- property modal start -->
+    <div id="propModal" class="propModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+        <div class="propModalBox" role="document">
+            <!-- image -->
+            <div class="propModalImgWrap">
+                <img id="modalImg" src="images/b1.png" alt="Foto properti" class="propModalImg">
+            </div>
+            <!-- image -->
+            <!-- body -->
+            <div class="propModalBody">
+                <button type="button" id="modalClose" class="propModalClose" aria-label="Tutup detail properti"><i class="fa-solid fa-xmark"></i></button>
+                <span id="modalTag" class="propModalTag">Rumah</span>
+                <h2 id="modalTitle" class="propModalTitle">&nbsp;</h2>
+                <p class="propModalAddr"><i class="fa-solid fa-location-dot"></i><span id="modalAddr"></span></p>
+                <p id="modalPrice" class="propModalPrice"></p>
+                <div class="propModalMeta">
+                    <div class="propModalMetaItem"><i class="fa-solid fa-bed"></i><span id="modalBeds">0</span> Kamar Tidur</div>
+                    <div class="propModalMetaItem"><i class="fa-solid fa-bath"></i><span id="modalBaths">0</span> Kamar Mandi</div>
+                    <div class="propModalMetaItem"><i class="fa-solid fa-ruler-combined"></i><span id="modalArea">0</span> m&sup2;</div>
+                    <div class="propModalMetaItem"><i class="fa-solid fa-building"></i><span id="modalCity"></span></div>
+                </div>
+                <p id="modalDesc" class="propModalP"></p>
+                <div class="propModalActions">
+                    <a id="modalContact" href="contact.html" class="btnPrimary">Tanya Properti <i class="fa-solid fa-arrow-right"></i></a>
+                    <a id="modalWhatsapp" href="https://wa.me/6281232936733" target="_blank" rel="noopener" class="btnGhost"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                </div>
+            </div>
+            <!-- body -->
+        </div>
+    </div>
+    <!-- property modal end -->
+
+    <!-- footer part start -->
+    <footer class="footer">
+        <!-- container start -->
+        <div class="container">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
+                <!-- left side -->
+                <a href="index.html" class="left" aria-label="Omah home">
+                    <img src="images/footerLogo.png" alt="Omah logo">
+                </a>
+                <!-- left side -->
+                <!-- right side -->
+                <div class="right">
+                    <div class="flex gap-x-8 lg:gap-x-16">
+                        <!-- footer icons -->
+                        <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram footerIcon"></i></a>
+                        <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f footerIcon"></i></a>
+                        <a href="https://www.tumblr.com" target="_blank" rel="noopener" aria-label="Tumblr"><i class="fa-brands fa-tumblr footerIcon"></i></a>
+                        <a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in footerIcon"></i></a>
+                        <!-- footer icons -->
+                    </div>
+                </div>
+                <!-- right side -->
+            </div>
+        </div>
+        <!-- container end -->
+    </footer>
+    <!-- footer part end -->
+    <script src="js/script.js"></script>
+    <script src="js/properties.js"></script>
+</body>
+</html>
