@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Hubungi Omah melalui telepon, WhatsApp, email, atau kunjungi kantor kami di Jakarta Selatan. Tanyakan seputar KPR, booking, dan properti.">
-    <title>Kontak | Omah</title>
+    <meta name="description" content="Contact Omah by phone, WhatsApp, email, or visit our office in South Jakarta. Ask about mortgages, booking, and properties.">
+    <title>Contact | Omah</title>
     <!-- google fonts start here -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,20 +20,20 @@
     <header class="header">
         <!-- container start -->
         <div class="container relative">
-            <div class="flex items-center justify-between">
+            <div class="flex items-center justify-between gap-6">
                 <!-- header logo -->
-                <a href="index.html" class="logo" aria-label="Omah home">
-                    <img src="images/logo.png" alt="Omah logo">
+                <a href="index.html" class="logo shrink-0" aria-label="Omah home">
+                    <img src="images/logo.png" alt="Omah logo" class="w-[120px] sm:w-auto">
                 </a>
                 <!-- header logo -->
                 <!-- mobile menu button -->
-                <button id="navToggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navMenu" class="lg:hidden text-[#203239] text-2xl cursor-pointer">
+                <button id="navToggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navMenu" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl text-[#203239] text-xl cursor-pointer hover:bg-[#203239]/5 transition-colors duration-300">
                     <i class="fa-solid fa-bars-staggered"></i>
                 </button>
                 <!-- mobile menu button -->
                 <!-- nav start here -->
-                <nav id="navMenu" class="hidden lg:block absolute lg:static left-0 right-0 top-full z-40 bg-[#EEEDDE] lg:bg-transparent px-5 pb-5 pt-2 lg:p-0">
-                    <ul class="flex flex-col gap-y-3 lg:flex-row lg:gap-x-25">
+                <nav id="navMenu" class="navPanel">
+                    <ul class="flex flex-col gap-y-4 lg:flex-row lg:items-center lg:gap-x-16">
                         <li><a href="index.html" class="navLi">Home</a></li>
                         <li><a href="about.html" class="navLi">About</a></li>
                         <li><a href="properties.html" class="navLi">Properties</a></li>
@@ -56,8 +56,8 @@
                     <span class="breadcrumbSep">/</span>
                     <span class="breadcrumbCurrent">Contact</span>
                 </nav>
-                <h1 class="pageHeaderH1 pt-5">Mari Ngobrol tentang Hunian Impianmu</h1>
-                <p class="pageHeaderP">Tim Omah siap membantu pertanyaan seputar properti, simulasi KPR, booking unit, hingga kerja sama. Pilih kanal yang paling nyaman untukmu.</p>
+                <h1 class="pageHeaderH1 pt-5">Let's Talk About Your Dream Home</h1>
+                <p class="pageHeaderP">The Omah team is ready to help with property questions, mortgage simulations, unit bookings, and partnerships. Choose the channel that works best for you.</p>
             </div>
         </section>
         <!-- page header end -->
@@ -69,10 +69,10 @@
                     <!-- phone -->
                     <div class="contactInfoCard">
                         <div class="contactInfoIcon"><i class="fa-solid fa-phone"></i></div>
-                        <h2 class="contactInfoTitle">Telepon</h2>
+                        <h2 class="contactInfoTitle">Phone</h2>
                         <p class="contactInfoValue">+62 812 3293 6733</p>
-                        <p class="contactInfoNote">Senin - Jumat, 09.00 - 17.00 WIB</p>
-                        <a href="tel:+6281232936733" class="contactInfoLink">Telepon Sekarang <i class="fa-solid fa-arrow-right text-xs"></i></a>
+                        <p class="contactInfoNote">Monday - Friday, 09:00 - 17:00 WIB</p>
+                        <a href="tel:+6281232936733" class="contactInfoLink">Call Now <i class="fa-solid fa-arrow-right text-xs"></i></a>
                     </div>
                     <!-- phone -->
                     <!-- whatsapp -->
@@ -80,8 +80,8 @@
                         <div class="contactInfoIcon"><i class="fa-brands fa-whatsapp"></i></div>
                         <h2 class="contactInfoTitle">WhatsApp</h2>
                         <p class="contactInfoValue">+62 812 3293 6733</p>
-                        <p class="contactInfoNote">Balasan cepat setiap hari, 09.00 - 18.00 WIB</p>
-                        <a href="https://wa.me/6281232936733?text=Halo%20Omah%2C%20saya%20ingin%20bertanya%20tentang%20properti." target="_blank" rel="noopener" class="contactInfoLink">Chat WhatsApp <i class="fa-solid fa-arrow-right text-xs"></i></a>
+                        <p class="contactInfoNote">Fast replies daily, 09:00 - 18:00 WIB</p>
+                        <a href="https://wa.me/6281232936733?text=Hello%20Omah%2C%20I%20would%20like%20to%20ask%20about%20a%20property." target="_blank" rel="noopener" class="contactInfoLink">Chat on WhatsApp <i class="fa-solid fa-arrow-right text-xs"></i></a>
                     </div>
                     <!-- whatsapp -->
                     <!-- email -->
@@ -89,17 +89,17 @@
                         <div class="contactInfoIcon"><i class="fa-solid fa-envelope"></i></div>
                         <h2 class="contactInfoTitle">Email</h2>
                         <p class="contactInfoValue">hello@omah.id</p>
-                        <p class="contactInfoNote">Dibalas maksimal 1 hari kerja</p>
-                        <a href="mailto:hello@omah.id" class="contactInfoLink">Kirim Email <i class="fa-solid fa-arrow-right text-xs"></i></a>
+                        <p class="contactInfoNote">Replies within 1 business day</p>
+                        <a href="mailto:hello@omah.id" class="contactInfoLink">Send Email <i class="fa-solid fa-arrow-right text-xs"></i></a>
                     </div>
                     <!-- email -->
                     <!-- office -->
                     <div class="contactInfoCard">
                         <div class="contactInfoIcon"><i class="fa-solid fa-location-dot"></i></div>
-                        <h2 class="contactInfoTitle">Kantor Jakarta</h2>
+                        <h2 class="contactInfoTitle">Jakarta Office</h2>
                         <p class="contactInfoValue">Jl. TB Simatupang No. 88, Jakarta Selatan 12430</p>
-                        <p class="contactInfoNote">Senin - Sabtu, 09.00 - 17.00 WIB</p>
-                        <a href="https://maps.google.com/?q=Jl.+TB+Simatupang+No.+88+Jakarta+Selatan" target="_blank" rel="noopener" class="contactInfoLink">Lihat di Maps <i class="fa-solid fa-arrow-right text-xs"></i></a>
+                        <p class="contactInfoNote">Monday - Saturday, 09:00 - 17:00 WIB</p>
+                        <a href="https://maps.google.com/?q=Jl.+TB+Simatupang+No.+88+Jakarta+Selatan" target="_blank" rel="noopener" class="contactInfoLink">View on Maps <i class="fa-solid fa-arrow-right text-xs"></i></a>
                     </div>
                     <!-- office -->
                 </div>
@@ -114,64 +114,64 @@
                     <!-- form side -->
                     <div class="lg:col-span-7">
                         <div class="inquiryForm">
-                            <p class="sectionTag">Kirim Pesan</p>
-                            <h2 class="sectionTitle">Ceritakan kebutuhan propertimu</h2>
-                            <p class="sectionDesc pt-3 pb-7">Isi form di bawah ini dan tim kami akan menghubungimu dengan rekomendasi yang sesuai.</p>
+                            <p class="sectionTag">Send a Message</p>
+                            <h2 class="sectionTitle">Tell us about your property needs</h2>
+                            <p class="sectionDesc pt-3 pb-7">Fill out the form below and our team will get back to you with the right recommendations.</p>
                             <!-- success -->
                             <div id="formSuccess" class="formSuccess mb-6" role="status" aria-live="polite">
                                 <i class="fa-solid fa-circle-check mt-0.5"></i>
-                                <span id="formSuccessText">Terima kasih! Pesanmu sudah kami terima. Tim Omah akan menghubungi kamu dalam 1x24 jam.</span>
+                                <span id="formSuccessText">Thank you! We have received your message. The Omah team will contact you within 24 hours.</span>
                             </div>
                             <!-- success -->
                             <form id="inquiryForm" novalidate>
                                 <div class="formGrid">
                                     <!-- name -->
                                     <div class="formGroup">
-                                        <label for="name" class="formLabel">Nama Lengkap <span class="formRequired">*</span></label>
-                                        <input id="name" name="name" type="text" class="formControl" placeholder="Nama Anda" autocomplete="name" aria-describedby="nameError">
-                                        <p id="nameError" class="formErrorMsg" data-error-for="name">Nama minimal 2 karakter.</p>
+                                        <label for="name" class="formLabel">Full Name <span class="formRequired">*</span></label>
+                                        <input id="name" name="name" type="text" class="formControl" placeholder="Your name" autocomplete="name" aria-describedby="nameError">
+                                        <p id="nameError" class="formErrorMsg" data-error-for="name">Name must be at least 2 characters.</p>
                                     </div>
                                     <!-- name -->
                                     <!-- email -->
                                     <div class="formGroup">
                                         <label for="email" class="formLabel">Email <span class="formRequired">*</span></label>
-                                        <input id="email" name="email" type="email" class="formControl" placeholder="nama@email.com" autocomplete="email" aria-describedby="emailError">
-                                        <p id="emailError" class="formErrorMsg" data-error-for="email">Masukkan alamat email yang valid.</p>
+                                        <input id="email" name="email" type="email" class="formControl" placeholder="name@email.com" autocomplete="email" aria-describedby="emailError">
+                                        <p id="emailError" class="formErrorMsg" data-error-for="email">Please enter a valid email address.</p>
                                     </div>
                                     <!-- email -->
                                     <!-- phone -->
                                     <div class="formGroup">
-                                        <label for="whatsappNumber" class="formLabel">Nomor WhatsApp <span class="formRequired">*</span></label>
+                                        <label for="whatsappNumber" class="formLabel">WhatsApp Number <span class="formRequired">*</span></label>
                                         <input id="whatsappNumber" name="phone" type="tel" class="formControl" placeholder="08xxxxxxxxxx" autocomplete="tel" aria-describedby="phoneError">
-                                        <p id="phoneError" class="formErrorMsg" data-error-for="phone">Nomor telepon 9 - 15 digit.</p>
+                                        <p id="phoneError" class="formErrorMsg" data-error-for="phone">Phone number must be 9-15 digits.</p>
                                     </div>
                                     <!-- phone -->
                                     <!-- service -->
                                     <div class="formGroup">
-                                        <label for="service" class="formLabel">Tertarik Dengan <span class="formRequired">*</span></label>
+                                        <label for="service" class="formLabel">Interested In <span class="formRequired">*</span></label>
                                         <select id="service" name="service" class="formControl" aria-describedby="serviceError">
-                                            <option value="" selected disabled>Pilih layanan</option>
-                                            <option value="Konsultasi Properti">Konsultasi Properti</option>
-                                            <option value="Membeli Rumah">Membeli Rumah</option>
-                                            <option value="KPR &amp; Sertifikasi">KPR &amp; Sertifikasi</option>
-                                            <option value="Booking Unit">Booking Unit</option>
-                                            <option value="Kerja Sama Arsitek">Kerja Sama Arsitek</option>
-                                            <option value="Lainnya">Lainnya</option>
+                                            <option value="" selected disabled>Select a service</option>
+                                            <option value="Property Consultation">Property Consultation</option>
+                                            <option value="Buying a Home">Buying a Home</option>
+                                            <option value="Mortgage &amp; Certification">Mortgage &amp; Certification</option>
+                                            <option value="Unit Booking">Unit Booking</option>
+                                            <option value="Architect Partnership">Architect Partnership</option>
+                                            <option value="Other">Other</option>
                                         </select>
-                                        <p id="serviceError" class="formErrorMsg" data-error-for="service">Silakan pilih layanan yang diminati.</p>
+                                        <p id="serviceError" class="formErrorMsg" data-error-for="service">Please select a service.</p>
                                     </div>
                                     <!-- service -->
                                     <!-- message -->
                                     <div class="formGroup formGroupFull">
-                                        <label for="message" class="formLabel">Pesan <span class="formRequired">*</span></label>
-                                        <textarea id="message" name="message" class="formTextarea" placeholder="Ceritakan kebutuhan, budget, atau properti yang ingin ditanyakan..." aria-describedby="messageError"></textarea>
-                                        <p id="messageError" class="formErrorMsg" data-error-for="message">Pesan minimal 10 karakter.</p>
+                                        <label for="message" class="formLabel">Message <span class="formRequired">*</span></label>
+                                        <textarea id="message" name="message" class="formTextarea" placeholder="Tell us about your needs, budget, or the property you want to ask about..." aria-describedby="messageError"></textarea>
+                                        <p id="messageError" class="formErrorMsg" data-error-for="message">Message must be at least 10 characters.</p>
                                     </div>
                                     <!-- message -->
                                 </div>
                                 <div class="pt-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-                                    <p class="font-Poppins text-xs text-[#203239]/45 leading-5 max-w-[320px]">Dengan mengirim form ini, kamu setuju dihubungi oleh tim Omah melalui telepon, WhatsApp, atau email.</p>
-                                    <button type="submit" id="submitBtn" class="formSubmit">Kirim Pesan <i class="fa-solid fa-paper-plane"></i></button>
+                                    <p class="font-Poppins text-xs text-[#203239]/45 leading-5 max-w-[320px]">By submitting this form, you agree to be contacted by the Omah team via phone, WhatsApp, or email.</p>
+                                    <button type="submit" id="submitBtn" class="formSubmit">Send Message <i class="fa-solid fa-paper-plane"></i></button>
                                 </div>
                             </form>
                         </div>
@@ -181,25 +181,25 @@
                     <div class="lg:col-span-5 flex flex-col gap-6">
                         <div class="mapWrap">
                             <div class="flex items-center justify-between gap-3 px-3 pt-3 pb-2">
-                                <h3 class="font-Poppins text-sm font-semibold text-[#203239]"><i class="fa-solid fa-map-location-dot text-[#FF7527] mr-2"></i>Lokasi Kantor Jakarta</h3>
-                                <a href="https://maps.google.com/?q=Jl.+TB+Simatupang+No.+88+Jakarta+Selatan" target="_blank" rel="noopener" class="font-Poppins text-xs font-semibold text-[#FF7527] hover:text-[#203239] duration-300">Buka Maps <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i></a>
+                                <h3 class="font-Poppins text-sm font-semibold text-[#203239]"><i class="fa-solid fa-map-location-dot text-[#FF7527] mr-2"></i>Jakarta Office Location</h3>
+                                <a href="https://maps.google.com/?q=Jl.+TB+Simatupang+No.+88+Jakarta+Selatan" target="_blank" rel="noopener" class="font-Poppins text-xs font-semibold text-[#FF7527] hover:text-[#203239] duration-300">Open Maps <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i></a>
                             </div>
-                            <iframe src="https://www.google.com/maps?q=Jakarta%20Selatan&output=embed" class="mapFrame" title="Lokasi kantor Omah di Jakarta Selatan" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                            <iframe src="https://www.google.com/maps?q=Jakarta%20Selatan&output=embed" class="mapFrame" title="Omah office location in South Jakarta" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
                         </div>
                         <div class="officeCard">
                             <div class="flex items-start gap-x-4">
                                 <div class="contactInfoIcon mb-0 shrink-0"><i class="fa-solid fa-building"></i></div>
                                 <div>
-                                    <h3 class="contactInfoTitle">Kantor Pusat Omah</h3>
+                                    <h3 class="contactInfoTitle">Omah Headquarters</h3>
                                     <p class="contactInfoValue">Jl. TB Simatupang No. 88, Cilandak, Jakarta Selatan 12430</p>
                                 </div>
                             </div>
                             <div class="officeHours">
-                                <div class="officeHoursRow"><span>Senin - Jumat</span><strong>09.00 - 17.00</strong></div>
-                                <div class="officeHoursRow"><span>Sabtu</span><strong>09.00 - 13.00</strong></div>
-                                <div class="officeHoursRow"><span>Minggu &amp; hari libur</span><strong>Tutup</strong></div>
+                                <div class="officeHoursRow"><span>Monday - Friday</span><strong>09:00 - 17:00</strong></div>
+                                <div class="officeHoursRow"><span>Saturday</span><strong>09:00 - 13:00</strong></div>
+                                <div class="officeHoursRow"><span>Sunday &amp; public holidays</span><strong>Closed</strong></div>
                             </div>
-                            <a href="https://maps.google.com/?q=Jl.+TB+Simatupang+No.+88+Jakarta+Selatan" target="_blank" rel="noopener" class="btnDark w-full mt-6"><i class="fa-solid fa-diamond-turn-right"></i> Buka Google Maps</a>
+                            <a href="https://maps.google.com/?q=Jl.+TB+Simatupang+No.+88+Jakarta+Selatan" target="_blank" rel="noopener" class="btnDark w-full mt-6"><i class="fa-solid fa-diamond-turn-right"></i> Open Google Maps</a>
                         </div>
                     </div>
                     <!-- map side -->
@@ -215,9 +215,9 @@
                     <!-- faq intro -->
                     <div class="lg:col-span-4">
                         <p class="sectionTag">FAQ</p>
-                        <h2 class="sectionTitle">Pertanyaan seputar KPR &amp; booking</h2>
-                        <p class="sectionDesc pt-4">Belum menemukan jawaban yang kamu cari? Tim Omah siap menjelaskan langkah demi langkah tanpa biaya konsultasi.</p>
-                        <a href="https://wa.me/6281232936733?text=Halo%20Omah%2C%20saya%20ingin%20bertanya%20soal%20KPR%20dan%20booking%20unit." target="_blank" rel="noopener" class="btnDark mt-6"><i class="fa-brands fa-whatsapp"></i> Tanya via WhatsApp</a>
+                        <h2 class="sectionTitle">Questions about mortgages &amp; booking</h2>
+                        <p class="sectionDesc pt-4">Didn't find the answer you were looking for? The Omah team is ready to walk you through everything with no consultation fee.</p>
+                        <a href="https://wa.me/6281232936733?text=Hello%20Omah%2C%20I%20would%20like%20to%20ask%20about%20mortgages%20and%20unit%20booking." target="_blank" rel="noopener" class="btnDark mt-6"><i class="fa-brands fa-whatsapp"></i> Ask via WhatsApp</a>
                     </div>
                     <!-- faq intro -->
                     <!-- faq list -->
@@ -226,66 +226,66 @@
                             <!-- faq item -->
                             <div class="faqItem">
                                 <button type="button" class="faqQuestion" aria-expanded="false" aria-controls="faqAnswer1">
-                                    <span class="faqQuestionText">Apakah bisa booking unit sebelum survei lokasi?</span>
+                                    <span class="faqQuestionText">Can I book a unit before visiting the location?</span>
                                     <i class="fa-solid fa-plus faqIcon"></i>
                                 </button>
                                 <div id="faqAnswer1" class="faqAnswer" role="region">
-                                    <p class="faqAnswerInner">Bisa. Booking fee akan mengunci unit pilihanmu selama periode tertentu. Namun kami sangat menyarankan survei terlebih dahulu agar kamu yakin dengan lokasi, akses, dan kondisi lingkungan. Booking fee dapat dikembalikan sesuai ketentuan yang tertulis di formulir booking.</p>
+                                    <p class="faqAnswerInner">Yes. The booking fee will reserve your chosen unit for a specific period. However, we strongly recommend visiting the location first so you feel confident about the area, access, and surroundings. The booking fee is refundable according to the terms stated in the booking form.</p>
                                 </div>
                             </div>
                             <!-- faq item -->
                             <!-- faq item -->
                             <div class="faqItem">
                                 <button type="button" class="faqQuestion" aria-expanded="false" aria-controls="faqAnswer2">
-                                    <span class="faqQuestionText">Berapa DP minimal untuk pengajuan KPR?</span>
+                                    <span class="faqQuestionText">What is the minimum down payment for a mortgage application?</span>
                                     <i class="fa-solid fa-plus faqIcon"></i>
                                 </button>
                                 <div id="faqAnswer2" class="faqAnswer" role="region">
-                                    <p class="faqAnswerInner">DP minimal umumnya 10% - 20% dari harga properti, tergantung kebijakan bank dan profil kreditmu. Tim Omah akan membantu simulasi cicilan serta membandingkan skema dari beberapa bank rekanan agar kamu bisa memilih yang paling ringan.</p>
+                                    <p class="faqAnswerInner">The minimum down payment is generally 10% - 20% of the property price, depending on the bank's policy and your credit profile. The Omah team will help you simulate installments and compare options from several partner banks so you can choose the most comfortable plan.</p>
                                 </div>
                             </div>
                             <!-- faq item -->
                             <!-- faq item -->
                             <div class="faqItem">
                                 <button type="button" class="faqQuestion" aria-expanded="false" aria-controls="faqAnswer3">
-                                    <span class="faqQuestionText">Dokumen apa saja yang dibutuhkan untuk KPR?</span>
+                                    <span class="faqQuestionText">What documents are required for a mortgage application?</span>
                                     <i class="fa-solid fa-plus faqIcon"></i>
                                 </button>
                                 <div id="faqAnswer3" class="faqAnswer" role="region">
-                                    <p class="faqAnswerInner">Untuk karyawan: KTP, kartu keluarga, NPWP, slip gaji 3 bulan terakhir, rekening koran 3 bulan, dan surat keterangan kerja. Untuk wiraswasta: dokumen usaha, rekening koran 6 bulan, dan laporan keuangan. Tim kami akan memeriksa kelengkapan sebelum pengajuan.</p>
+                                    <p class="faqAnswerInner">For employees: national ID, family card, tax ID, the last 3 months of payslips, 3 months of bank statements, and an employment letter. For business owners: business documents, 6 months of bank statements, and financial reports. Our team will review your documents before submission.</p>
                                 </div>
                             </div>
                             <!-- faq item -->
                             <!-- faq item -->
                             <div class="faqItem">
                                 <button type="button" class="faqQuestion" aria-expanded="false" aria-controls="faqAnswer4">
-                                    <span class="faqQuestionText">Berapa lama proses sertifikasi setelah akad?</span>
+                                    <span class="faqQuestionText">How long does the certification process take after closing?</span>
                                     <i class="fa-solid fa-plus faqIcon"></i>
                                 </button>
                                 <div id="faqAnswer4" class="faqAnswer" role="region">
-                                    <p class="faqAnswerInner">Proses sertifikasi HGB umumnya memakan waktu 3 - 6 bulan setelah akad, tergantung kelengkapan dokumen dan antrean di kantor pertanahan. Omah mendampingi proses ini dan memberikan update berkala sampai sertifikat atas namamu selesai.</p>
+                                    <p class="faqAnswerInner">The land title certification process usually takes 3 - 6 months after closing, depending on document completeness and the queue at the land office. Omah assists you through this process and provides regular updates until the certificate is issued in your name.</p>
                                 </div>
                             </div>
                             <!-- faq item -->
                             <!-- faq item -->
                             <div class="faqItem">
                                 <button type="button" class="faqQuestion" aria-expanded="false" aria-controls="faqAnswer5">
-                                    <span class="faqQuestionText">Apakah tersedia opsi custom desain interior?</span>
+                                    <span class="faqQuestionText">Is custom interior design available?</span>
                                     <i class="fa-solid fa-plus faqIcon"></i>
                                 </button>
                                 <div id="faqAnswer5" class="faqAnswer" role="region">
-                                    <p class="faqAnswerInner">Ya, untuk unit tertentu tersedia paket custom interior bersama tim arsitek Omah. Kamu bisa memilih material, tata letak, dan warna sesuai selera. Biaya dan waktu pengerjaan akan disesuaikan dengan lingkup perubahan yang diinginkan.</p>
+                                    <p class="faqAnswerInner">Yes, for selected units a custom interior package is available with the Omah architect team. You can choose materials, layout, and colors to match your taste. Costs and timelines will be adjusted based on the scope of changes you want.</p>
                                 </div>
                             </div>
                             <!-- faq item -->
                             <!-- faq item -->
                             <div class="faqItem">
                                 <button type="button" class="faqQuestion" aria-expanded="false" aria-controls="faqAnswer6">
-                                    <span class="faqQuestionText">Apakah harga properti sudah termasuk pajak dan notaris?</span>
+                                    <span class="faqQuestionText">Does the property price include taxes and notary fees?</span>
                                     <i class="fa-solid fa-plus faqIcon"></i>
                                 </button>
                                 <div id="faqAnswer6" class="faqAnswer" role="region">
-                                    <p class="faqAnswerInner">Harga yang tertera belum termasuk BPHTB, biaya notaris/PPAT, dan biaya bank terkait KPR. Tim Omah akan memberikan rincian lengkap sejak awal sehingga tidak ada biaya tersembunyi saat proses berlangsung.</p>
+                                    <p class="faqAnswerInner">The listed price does not include land transfer tax, notary/PPAT fees, or bank-related mortgage costs. The Omah team will provide a full breakdown upfront so there are no hidden costs during the process.</p>
                                 </div>
                             </div>
                             <!-- faq item -->
@@ -298,28 +298,24 @@
         <!-- faq end -->
     </main>
 
-    <!-- footer part start -->
+        <!-- footer part start -->
     <footer class="footer">
         <!-- container start -->
         <div class="container">
-            <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
-                <!-- left side -->
-                <a href="index.html" class="left" aria-label="Omah home">
-                    <img src="images/footerLogo.png" alt="Omah logo">
-                </a>
-                <!-- left side -->
-                <!-- right side -->
-                <div class="right">
-                    <div class="flex gap-x-8 lg:gap-x-16">
-                        <!-- footer icons -->
-                        <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram footerIcon"></i></a>
-                        <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f footerIcon"></i></a>
-                        <a href="https://www.tumblr.com" target="_blank" rel="noopener" aria-label="Tumblr"><i class="fa-brands fa-tumblr footerIcon"></i></a>
-                        <a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in footerIcon"></i></a>
-                        <!-- footer icons -->
-                    </div>
+            <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+                <div class="flex flex-col items-center md:items-start gap-3">
+                    <a href="index.html" aria-label="Omah home"><img src="images/footerLogo.png" alt="Omah logo" class="w-[120px]"></a>
+                    <p class="font-Poppins text-sm text-white/55 text-center md:text-left">Building homes, growing stories.</p>
                 </div>
-                <!-- right side -->
+                <div class="flex flex-col items-center md:items-end gap-4">
+                    <div class="flex items-center gap-x-5">
+                        <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram" class="w-10 h-10 rounded-full border border-white/15 flex items-center justify-center hover:border-[#FF7527] hover:bg-[#FF7527]/10 transition-all duration-300"><i class="fa-brands fa-instagram footerIcon"></i></a>
+                        <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook" class="w-10 h-10 rounded-full border border-white/15 flex items-center justify-center hover:border-[#FF7527] hover:bg-[#FF7527]/10 transition-all duration-300"><i class="fa-brands fa-facebook-f footerIcon"></i></a>
+                        <a href="https://www.tumblr.com" target="_blank" rel="noopener" aria-label="Tumblr" class="w-10 h-10 rounded-full border border-white/15 flex items-center justify-center hover:border-[#FF7527] hover:bg-[#FF7527]/10 transition-all duration-300"><i class="fa-brands fa-tumblr footerIcon"></i></a>
+                        <a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn" class="w-10 h-10 rounded-full border border-white/15 flex items-center justify-center hover:border-[#FF7527] hover:bg-[#FF7527]/10 transition-all duration-300"><i class="fa-brands fa-linkedin-in footerIcon"></i></a>
+                    </div>
+                    <p class="font-Poppins text-xs text-white/35">&copy; 2026 Omah. All rights reserved.</p>
+                </div>
             </div>
         </div>
         <!-- container end -->
