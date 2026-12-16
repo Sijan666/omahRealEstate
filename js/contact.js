@@ -77,11 +77,11 @@
 
         if (propertyName) {
             if (serviceInput) {
-                serviceInput.value = "Konsultasi Properti";
+                serviceInput.value = "Property Consultation";
             }
             if (messageInput) {
                 messageInput.value =
-                    "Halo Omah, saya ingin bertanya tentang properti " + propertyName + ".";
+                    "Hello Omah, I would like to ask about " + propertyName + ".";
             }
         }
 
@@ -118,9 +118,9 @@
             window.setTimeout(() => {
                 if (success && successText) {
                     successText.textContent =
-                        "Terima kasih, " +
+                        "Thank you, " +
                         firstName +
-                        "! Pesanmu sudah kami terima. Tim Omah akan menghubungi kamu dalam 1x24 jam.";
+                        "! We have received your message. The Omah team will contact you within 24 hours.";
                     success.classList.add("isVisible");
                     success.scrollIntoView({ behavior: "smooth", block: "center" });
                 }
