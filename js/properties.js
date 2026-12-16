@@ -7,6 +7,21 @@
         return;
     }
 
+    const typeLabels = {
+        Rumah: "House",
+        Apartemen: "Apartment",
+        Townhouse: "Townhouse",
+        Villa: "Villa"
+    };
+
+    const badgeLabels = {
+        Terlaris: "Best Seller",
+        Favorit: "Favorite",
+        Baru: "New",
+        Premium: "Premium",
+        Eksklusif: "Exclusive"
+    };
+
     const properties = [
         {
             id: 1,
@@ -20,7 +35,7 @@
             address: "Jl. Rungkut Asri Timur No. 6, Rungkut, Surabaya 60293",
             img: "images/b1.png",
             badge: "Terlaris",
-            desc: "Rumah dua lantai dengan taman belakang yang lapang, carport untuk dua mobil, dan ventilasi silang di setiap ruangan. Berada di kawasan Rungkut yang tenang dengan akses mudah ke Jalan Raya Merr dan Universitas Airlangga."
+            desc: "A two-story home with a spacious backyard, a two-car carport, and cross ventilation in every room. Located in a quiet Rungkut neighborhood with easy access to Jalan Raya Merr and Airlangga University."
         },
         {
             id: 2,
@@ -34,7 +49,7 @@
             address: "Jl. Deplu Raya No.16, Bintaro, Pesanggrahan, Jakarta Selatan 12330",
             img: "images/b2.png",
             badge: "Favorit",
-            desc: "Apartemen tiga kamar tidur dengan balkon menghadap taman kota. Dilengkapi kolam renang, gym, keamanan 24 jam, dan akses langsung ke Bintaro Jaya Xchange serta stasiun KRL terdekat."
+            desc: "A three-bedroom apartment with a balcony overlooking the city park. Features a swimming pool, gym, 24-hour security, and direct access to Bintaro Jaya Xchange and the nearest commuter rail station."
         },
         {
             id: 3,
@@ -48,7 +63,7 @@
             address: "Jl. Lebak Bulus I No.1, Cilandak, Jakarta Selatan 12440",
             img: "images/b3.png",
             badge: "Favorit",
-            desc: "Townhouse tiga lantai dengan rooftop dan taman privat di kawasan South Jakarta. Dirancang untuk keluarga besar yang menginginkan ruang kerja, ruang tamu lapang, dan akses cepat ke Jalan TB Simatupang."
+            desc: "A three-story townhouse with a rooftop and a private garden in South Jakarta. Designed for larger families who want a home office, a spacious living room, and quick access to Jalan TB Simatupang."
         },
         {
             id: 4,
@@ -62,7 +77,7 @@
             address: "Jl. Taman Kencana No. 12, Sukajadi, Bandung 40162",
             img: "images/b1.png",
             badge: "Baru",
-            desc: "Hunian bernuansa hijau di tengah Kota Bandung dengan pencahayaan alami melimpah. Dekat dengan sekolah, rumah sakit, dan pusat kuliner, cocok untuk keluarga muda yang menyukai gaya hidup sehat."
+            desc: "A green-themed home in the heart of Bandung with abundant natural light. Close to schools, hospitals, and dining spots, making it a great fit for young families who value a healthy lifestyle."
         },
         {
             id: 5,
@@ -76,7 +91,7 @@
             address: "Jl. Raya Serpong KM.8, Pakulonan, Tangerang Selatan 15325",
             img: "images/b2.png",
             badge: "",
-            desc: "Rumah satu lantai dengan konsep minimalis modern dan taman depan kecil. Berada dalam cluster berpagar dengan satu gerbang utama, dekat dengan akses tol Serpong dan kawasan komersial BSD."
+            desc: "A single-story home with a modern minimalist concept and a small front garden. Located in a gated cluster with a single main entrance, close to the Serpong toll road and the BSD commercial area."
         },
         {
             id: 6,
@@ -90,7 +105,7 @@
             address: "Jl. Boulevard Barat No. 88, Kelapa Gading, Jakarta Utara 14240",
             img: "images/b3.png",
             badge: "Premium",
-            desc: "Rumah besar dua lantai dengan kolam renang pribadi dan ruang keluarga terbuka. Terletak di kawasan Kelapa Gading yang matang dengan akses cepat ke mall, sekolah internasional, dan jalan tol."
+            desc: "A large two-story home with a private pool and an open family area. Situated in the established Kelapa Gading area with quick access to malls, international schools, and toll roads."
         },
         {
             id: 7,
@@ -104,7 +119,7 @@
             address: "Jl. Raya Cisauk, Serpong Garden, Tangerang 15341",
             img: "images/b1.png",
             badge: "",
-            desc: "Apartemen dua kamar dengan pemandangan hijau dan fasilitas lengkap. Pilihan tepat untuk pasangan muda atau investor yang mencari unit siap sewa dekat stasiun Cisauk dan kawasan BSD."
+            desc: "A two-bedroom apartment with green views and complete facilities. A smart choice for young couples or investors looking for a ready-to-rent unit near Cisauk Station and the BSD area."
         },
         {
             id: 8,
@@ -118,7 +133,7 @@
             address: "Jl. Kejawan Putih Tambak, Pakuwon City, Surabaya 60112",
             img: "images/b2.png",
             badge: "Baru",
-            desc: "Townhouse modern di kawasan Pakuwon City dengan akses ke lagoon dan club house. Setiap unit memiliki dapur terbuka, kamar utama dengan walk-in closet, dan carport pribadi."
+            desc: "A modern townhouse in Pakuwon City with access to the lagoon and clubhouse. Each unit features an open kitchen, a primary bedroom with a walk-in closet, and a private carport."
         },
         {
             id: 9,
@@ -132,7 +147,7 @@
             address: "Jl. Dago Golf No. 21, Coblong, Bandung 40135",
             img: "images/b3.png",
             badge: "Eksklusif",
-            desc: "Villa keluarga dengan pemandangan perbukitan Dago dan udara sejuk. Memiliki lima kamar tidur, ruang bioskop, taman luas, serta area outdoor untuk berkumpul. Ideal sebagai hunian utama maupun rumah liburan."
+            desc: "A family villa with hillside views of Dago and cool mountain air. Features five bedrooms, a home theater, a large garden, and an outdoor gathering area. Ideal as a primary residence or a holiday home."
         }
     ];
 
@@ -177,10 +192,11 @@
 
     const formatPrice = (value) => {
         if (value < 1) {
-            return "Rp " + Math.round(value * 1000).toLocaleString("id-ID") + " Juta";
+            return "IDR " + Math.round(value * 1000) + " Million";
         }
 
-        return "Rp " + value.toLocaleString("id-ID", { maximumFractionDigits: 1 }) + " Miliar";
+        const formatted = Number.isInteger(value) ? String(value) : value.toLocaleString("en-US", { maximumFractionDigits: 1 });
+        return "IDR " + formatted + " Billion";
     };
 
     const cardTemplate = (property) => {
@@ -195,21 +211,21 @@
         return (
             '<article class="propCard">' +
                 '<div class="propImgWrap">' +
-                    '<img src="' + property.img + '" alt="' + property.title + " di " + property.city + '" class="propImg" loading="lazy">' +
+                    '<img src="' + property.img + '" alt="' + property.title + " in " + property.city + '" class="propImg" loading="lazy">' +
                     badge +
-                    '<span class="propType">' + property.type + "</span>" +
+                    '<span class="propType">' + typeLabel + "</span>" +
                 "</div>" +
                 '<div class="propBody">' +
                     '<h3 class="propTitle">' + property.title + "</h3>" +
                     '<p class="propAddr"><i class="fa-solid fa-location-dot"></i><span>' + property.address + "</span></p>" +
                     '<p class="propPrice">' + formatPrice(property.price) + "</p>" +
                     '<div class="propMeta">' +
-                        '<span class="propMetaItem"><i class="fa-solid fa-bed"></i>' + property.beds + " KT</span>" +
-                        '<span class="propMetaItem"><i class="fa-solid fa-bath"></i>' + property.baths + " KM</span>" +
+                        '<span class="propMetaItem"><i class="fa-solid fa-bed"></i>' + property.beds + " BD</span>" +
+                        '<span class="propMetaItem"><i class="fa-solid fa-bath"></i>' + property.baths + " BA</span>" +
                         '<span class="propMetaItem"><i class="fa-solid fa-ruler-combined"></i>' + property.area + " m&sup2;</span>" +
                     "</div>" +
                     '<div class="propActions">' +
-                        '<button type="button" class="propDetailBtn" data-detail="' + property.id + '">Lihat Detail <i class="fa-solid fa-arrow-right"></i></button>' +
+                        '<button type="button" class="propDetailBtn" data-detail="' + property.id + '">View Details <i class="fa-solid fa-arrow-right"></i></button>' +
                         '<a href="contact.html?property=' + encodeURIComponent(property.title) + '" class="propBookBtn">Hubungi</a>' +
                     "</div>" +
                 "</div>" +
@@ -283,7 +299,7 @@
             if (remaining > 0) {
                 loadMoreBtn.classList.remove("isHidden");
                 loadMoreBtn.innerHTML =
-                    'Muat Lebih Banyak (' + remaining + ') <i class="fa-solid fa-chevron-down"></i>';
+                    'Load More (' + remaining + ') <i class="fa-solid fa-chevron-down"></i>';
             } else {
                 loadMoreBtn.classList.add("isHidden");
             }
@@ -321,7 +337,7 @@
         lastFocused = document.activeElement;
 
         modalImg.src = property.img;
-        modalImg.alt = property.title + " di " + property.city;
+        modalImg.alt = property.title + " in " + property.city;
         modalTag.textContent = property.type + " \u00B7 " + property.city;
         modalTitle.textContent = property.title;
         modalAddr.textContent = property.address;
@@ -335,16 +351,16 @@
         modalWhatsapp.href =
             "https://wa.me/6281232936733?text=" +
             encodeURIComponent(
-                "Halo Omah, saya tertarik dengan " +
+                "Hello Omah, I am interested in " +
                     property.title +
-                    " (" +
+                    " in " +
                     property.city +
-                    "). Bisa minta informasi lebih lanjut?"
+                    ". Could you please share more information?"
             );
 
         modal.classList.add("propModalOpen");
         modal.setAttribute("aria-hidden", "false");
-        document.body.style.overflow = "hidden";
+        document.body.classList.add("modal-open");
 
         if (modalClose) {
             modalClose.focus();
@@ -354,7 +370,7 @@
     const closeModal = () => {
         modal.classList.remove("propModalOpen");
         modal.setAttribute("aria-hidden", "true");
-        document.body.style.overflow = "";
+        document.body.classList.remove("modal-open");
 
         if (lastFocused && typeof lastFocused.focus === "function") {
             lastFocused.focus();
