@@ -20,55 +20,58 @@ body {
 
 /* header part */
 .header{
-    @apply w-full py-5 lg:py-12.5 bg-[#EEEDDE];
+    @apply w-full py-4 lg:py-6 bg-[#EEEDDE]/90 backdrop-blur-md sticky top-0 z-50 border-b border-[#203239]/5 transition-shadow duration-300;
+}
+.header.is-scrolled{
+    @apply shadow-[0_8px_30px_rgba(32,50,57,0.08)];
 }
 
 .navLi{
-    @apply inline-block cursor-pointer font-Poppins text-[#203239] hover:font-semibold duration-300 relative after:content-[''] after:absolute after:-bottom-1 after:left-1/2 after:-translate-x-1/2 after:w-0 after:h-0.5 after:bg-[#F6762E] after:transition-all after:duration-300 hover:after:w-[60%]
+    @apply inline-block cursor-pointer font-Poppins text-[#203239]/80 hover:text-[#203239] font-medium transition-all duration-300 relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-0 after:h-0.5 after:bg-[#F6762E] after:transition-all after:duration-300 hover:after:w-full
 }
 
 .navLi.active{
-    @apply font-semibold;
+    @apply font-semibold text-[#203239];
 }
 
 .navLi.active::after{
-    width: 60%;
+    width: 100%;
 }
 /* header part */
 
 /* banner part */
 .banner{
-    @apply w-full pt-12 pb-16 lg:pt-47 lg:pb-30;
+    @apply w-full pt-10 pb-16 lg:pt-20 lg:pb-24 overflow-hidden;
 }
 
 .bannerLeftH1{
-    @apply text-[#203239] font-Poppins font-semibold text-[28px] sm:text-[36px] lg:text-[56px] leading-tight w-full max-w-[777px] pb-6
+    @apply text-[#203239] font-Poppins font-semibold text-[32px] sm:text-[42px] lg:text-[56px] leading-[1.12] tracking-tight w-full max-w-[720px] pb-6
 }
 
 .bannerLeftp{
-    @apply text-sm sm:text-base font-Poppins text-[#203239]/55 w-full max-w-[548px] leading-7.5
+    @apply text-sm sm:text-base font-Poppins text-[#203239]/60 w-full max-w-[540px] leading-7 sm:leading-8
 }
 
 .bannerInput{
-    @apply relative w-full px-10 py-4 lg:py-6 bg-white text-sm sm:text-base text-[#203239]/55 rounded-[15px] lg:w-[508px] outline-none
+    @apply w-full h-13 sm:h-14 lg:h-15 pl-11 pr-4 bg-white text-sm sm:text-base text-[#203239] placeholder:text-[#203239]/40 rounded-xl lg:w-[460px] outline-none border border-transparent shadow-sm focus:border-[#FF7527] focus:ring-4 focus:ring-[#FF7527]/10 transition-all duration-300
 }
 
 .inputBtn{
-    @apply w-full lg:w-auto px-9 py-4 lg:py-6 bg-white text-[#203239]/55 rounded-[15px] cursor-pointer mt-3 sm:mt-0
+    @apply w-full sm:w-auto h-13 sm:h-14 lg:h-15 px-8 lg:px-10 bg-[#203239] text-white font-Poppins font-semibold text-sm sm:text-base rounded-xl cursor-pointer hover:bg-[#FF7527] hover:-translate-y-0.5 active:translate-y-0 shadow-sm hover:shadow-lg transition-all duration-300
 }
 /* banner part */
 
 /* service part  */
 .servicePart{
-    @apply py-12 lg:py-25
+    @apply py-16 lg:py-24
 }
 
 .serviceTagh3{
-    @apply text-2xl sm:text-3xl lg:text-[36px] font-Poppins font-semibold text-[#203239] w-full max-w-[533px] pb-10 lg:pb-15.5
+    @apply text-2xl sm:text-3xl lg:text-[40px] font-Poppins font-semibold text-[#203239] leading-tight tracking-tight w-full max-w-[560px] pb-10 lg:pb-14
 }
 
 .services{
-    @apply w-full lg:flex-1 py-5 pr-4.75 pl-8 rounded-[10px] hover:shadow-custom duration-300 border border-transparent hover:border hover:border-[#EEEDDE]
+    @apply w-full lg:flex-1 py-7 pr-6 pl-8 rounded-2xl bg-white border border-[#203239]/5 hover:border-[#FF7527]/20 hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col h-full
 }
 
 .serviceInside{
@@ -84,17 +87,20 @@ body {
 }
 
 .serviceP{
-    @apply text-sm sm:text-base font-Poppins text-[#203239]/55 w-full lg:max-w-[235px] pt-2 pb-8 lg:h-[150px] leading-7
+    @apply text-sm sm:text-base font-Poppins text-[#203239]/60 w-full pt-3 pb-8 leading-7 flex-1
 }
 
 .serviceBtn{
-    @apply text-[#203239] font-Poppins font-medium text-sm sm:text-base cursor-pointer
+    @apply inline-flex items-center text-[#203239] font-Poppins font-semibold text-sm sm:text-base cursor-pointer mt-auto transition-colors duration-300
+}
+.group:hover .serviceBtn{
+    @apply text-[#FF7527];
 }
 /* service part  */
 
 /* favorit part */
 .favorit{
-    @apply py-12 lg:py-17 bg-[#EEEDDE]
+    @apply py-16 lg:py-24 bg-[#EEEDDE] overflow-hidden
 }
 
 .favoritTitleh4{
@@ -102,25 +108,25 @@ body {
 }
 
 .favoritTitle{
-    @apply font-Poppins font-semibold text-2xl sm:text-3xl lg:text-[36px] text-[#203239] pt-2
+    @apply font-Poppins font-semibold text-2xl sm:text-3xl lg:text-[40px] text-[#203239] pt-2 leading-tight tracking-tight
 }
 
 .favoTexth3{
-    @apply text-2xl sm:text-3xl lg:text-[36px] font-Poppins font-semibold text-[#203239] w-full max-w-[507px]
+    @apply text-2xl sm:text-3xl lg:text-[40px] font-Poppins font-semibold text-[#203239] leading-tight tracking-tight w-full max-w-[520px]
 }
 
 .favoTextp{
-    @apply text-sm sm:text-base font-Poppins text-[#203239] w-full max-w-[570px] pt-6 pb-8 lg:pb-12 leading-7.5
+    @apply text-sm sm:text-base font-Poppins text-[#203239]/65 w-full max-w-[560px] pt-6 pb-8 lg:pb-10 leading-7 sm:leading-8
 }
 
 .favoBtn{
-    @apply px-6 py-3 lg:px-10.25 lg:py-3.25 text-[#203239] font-Poppins font-semibold text-sm sm:text-base rounded-[10px] border-2 border-[#203239] hover:bg-[#203239] duration-300 cursor-pointer hover:text-white whitespace-nowrap
+    @apply px-6 py-3.5 lg:px-8 text-[#203239] font-Poppins font-semibold text-sm sm:text-base rounded-xl border-2 border-[#203239] hover:bg-[#203239] duration-300 cursor-pointer hover:text-white hover:-translate-y-0.5 transition-all whitespace-nowrap
 }
 /* favorit part */
 
 /* berbagai part */
 .berbagai{
-    @apply py-12 lg:py-17
+    @apply py-16 lg:py-24
 }
 
 .berbagaiTitleh4{
@@ -128,7 +134,7 @@ body {
 }
 
 .berbagaiTitleh3{
-    @apply font-Poppins font-semibold text-2xl sm:text-3xl lg:text-[36px] text-[#203239] pt-2
+    @apply font-Poppins font-semibold text-2xl sm:text-3xl lg:text-[40px] text-[#203239] pt-2 leading-tight tracking-tight
 }
 
 .berbagaiCardh4{
@@ -142,15 +148,15 @@ body {
 
 /* contact part */
 .contact{
-    @apply py-10 lg:py-12 bg-[#EEEDDE]
+    @apply py-16 lg:py-24 bg-[#EEEDDE]
 }
 
 .contactTitle{
-    @apply font-Poppins font-semibold text-2xl sm:text-3xl lg:text-[36px] text-[#203239]
+    @apply font-Poppins font-semibold text-2xl sm:text-3xl lg:text-[40px] text-[#203239] leading-tight tracking-tight
 }
 
 .contactCard{
-    @apply w-full px-6 py-6 lg:px-10.25 lg:py-6.25 bg-white rounded-[10px]
+    @apply w-full px-6 py-6 lg:px-8 lg:py-7 bg-white rounded-2xl border border-[#203239]/5 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col h-full
 }
 
 .contactCardh5{
@@ -162,21 +168,21 @@ body {
 }
 
 .contactBtn{
-    @apply text-white text-base font-Poppins font-semibold px-4.5 py-2.5 rounded-[5px] bg-[#203239] cursor-pointer
+    @apply inline-flex items-center justify-center text-white text-sm sm:text-base font-Poppins font-semibold px-6 py-3 rounded-xl bg-[#203239] cursor-pointer hover:bg-[#FF7527] hover:-translate-y-0.5 transition-all duration-300 w-full sm:w-auto
 }
 
 .contactRightH3{
-    @apply font-Poppins font-semibold text-2xl sm:text-3xl lg:text-[36px] text-[#203239]
+    @apply font-Poppins font-semibold text-2xl sm:text-3xl lg:text-[40px] text-[#203239] leading-tight tracking-tight
 }
 /* contact part */
 
 /* footer part */
 .footer{
-    @apply py-6 lg:py-7.75 bg-[#203239]
+    @apply py-8 lg:py-10 bg-[#203239] border-t border-white/10
 }
 
 .footerIcon{
-    @apply text-white cursor-pointer text-xl lg:text-base hover:text-[#FF7527] duration-300
+    @apply text-white/80 cursor-pointer text-lg hover:text-[#FF7527] hover:-translate-y-0.5 transition-all duration-300
 }
 /* footer part */
 
@@ -211,7 +217,7 @@ body {
 
 /* page header */
 .pageHeader{
-    @apply w-full bg-[#EEEDDE] pt-12 pb-28 sm:pt-16 lg:pt-24 lg:pb-36
+    @apply w-full bg-[#EEEDDE] pt-10 pb-28 sm:pt-14 lg:pt-20 lg:pb-36
 }
 
 .pageHeaderH1{
@@ -265,11 +271,11 @@ body {
 }
 
 .aboutImg{
-    @apply w-full h-[320px] sm:h-[420px] lg:h-[520px] object-cover rounded-[20px]
+    @apply w-full h-[320px] sm:h-[420px] lg:h-[540px] object-cover rounded-2xl shadow-lg
 }
 
 .aboutBadge{
-    @apply absolute bottom-0 right-0 sm:right-4 bg-white rounded-[15px] shadow-custom px-4 py-4 flex items-center gap-x-4 max-w-[280px]
+    @apply absolute -bottom-2 right-4 sm:right-6 bg-white rounded-2xl shadow-xl px-5 py-4 flex items-center gap-x-4 max-w-[300px] border border-[#203239]/5
 }
 
 .aboutBadgeImg{
@@ -297,7 +303,7 @@ body {
 }
 
 .missionCard{
-    @apply bg-white rounded-[15px] p-6 lg:p-8 border border-[#EEEDDE] hover:shadow-custom duration-300 h-full
+    @apply bg-white rounded-2xl p-6 lg:p-8 border border-[#203239]/5 hover:border-[#FF7527]/20 hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 h-full
 }
 
 .missionIcon{
@@ -337,7 +343,7 @@ body {
 
 /* why choose us */
 .whyCard{
-    @apply bg-white rounded-[15px] p-6 lg:p-8 border border-[#EEEDDE] hover:shadow-custom hover:-translate-y-1 duration-300 h-full
+    @apply bg-white rounded-2xl p-6 lg:p-8 border border-[#203239]/5 hover:border-[#FF7527]/20 hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 h-full
 }
 
 .whyIcon{
@@ -354,7 +360,7 @@ body {
 
 /* team */
 .teamCard{
-    @apply bg-white rounded-[15px] overflow-hidden border border-[#EEEDDE] hover:shadow-custom hover:-translate-y-1 duration-300 h-full flex flex-col
+    @apply bg-white rounded-2xl overflow-hidden border border-[#203239]/5 hover:border-[#FF7527]/20 hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 h-full flex flex-col
 }
 
 .teamAvatar{
@@ -503,11 +509,11 @@ body {
 }
 
 .featuredImgWrap{
-    @apply relative min-h-[280px] sm:min-h-[360px] lg:min-h-full
+    @apply relative min-h-[280px] sm:min-h-[380px] lg:min-h-full overflow-hidden
 }
 
 .featuredImg{
-    @apply absolute inset-0 w-full h-full object-cover
+    @apply absolute inset-0 w-full h-full object-cover transition-transform duration-700 hover:scale-105
 }
 
 /* property cards */
@@ -516,7 +522,7 @@ body {
 }
 
 .propCard{
-    @apply bg-white rounded-[15px] overflow-hidden border border-[#EEEDDE] hover:shadow-custom hover:-translate-y-1 duration-300 flex flex-col h-full
+    @apply bg-white rounded-2xl overflow-hidden border border-[#203239]/5 hover:border-[#FF7527]/20 hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col h-full
 }
 
 .propImgWrap{
@@ -524,7 +530,7 @@ body {
 }
 
 .propImg{
-    @apply w-full h-56 sm:h-60 object-cover transition-transform duration-500
+    @apply w-full h-60 sm:h-64 object-cover transition-transform duration-500
 }
 
 .propCard:hover .propImg{
@@ -716,7 +722,7 @@ body {
 }
 
 .contactInfoCard{
-    @apply bg-white rounded-[15px] p-6 border border-[#EEEDDE] hover:shadow-custom hover:-translate-y-1 duration-300 h-full flex flex-col
+    @apply bg-white rounded-2xl p-6 lg:p-7 border border-[#203239]/5 hover:border-[#FF7527]/20 hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 h-full flex flex-col
 }
 
 .contactInfoIcon{
@@ -857,4 +863,64 @@ body {
 
 .faqItem.faqActive .faqAnswer{
     max-height: 500px;
+}
+
+
+/* nav panel */
+.navPanel{
+    @apply hidden lg:block absolute lg:static left-0 right-0 top-full z-40 bg-[#EEEDDE]/98 backdrop-blur-md lg:bg-transparent px-5 pb-6 pt-4 lg:p-0 border-b border-[#203239]/5 lg:border-0 shadow-lg lg:shadow-none;
+}
+.navPanel.is-open{
+    @apply block;
+}
+
+/* hero search */
+.heroSearch{
+    @apply pt-8 lg:pt-12 flex flex-col sm:flex-row items-stretch gap-3 sm:gap-4 w-full max-w-[680px];
+}
+.heroSearchField{
+    @apply relative flex-1;
+}
+.heroSearchIcon{
+    @apply absolute top-1/2 -translate-y-1/2 left-4 text-[#FF7527] text-base pointer-events-none;
+}
+
+/* cards & images */
+.serviceInsideP{
+    @apply text-[#FF7527] font-Poppins font-semibold text-base
+}
+.favoImgWrap{
+    @apply w-full lg:w-[55%] relative;
+}
+.favoImg{
+    @apply w-full h-[320px] sm:h-[420px] lg:h-[540px] object-cover rounded-2xl shadow-lg;
+}
+.favoText{
+    @apply w-full lg:w-[45%];
+}
+.residenceCard{
+    @apply flex flex-col h-full;
+}
+.residenceImgWrap{
+    @apply overflow-hidden rounded-2xl;
+}
+.residenceImg{
+    @apply w-full h-[260px] sm:h-[300px] lg:h-[340px] object-cover transition-transform duration-500;
+}
+.residenceCard:hover .residenceImg{
+    transform: scale(1.05);
+}
+.berbagaiCardp{
+    @apply text-sm sm:text-base text-[#203239]/60 font-Poppins leading-7 w-full
+}
+.contactCardTop{
+    @apply flex items-start gap-x-5;
+}
+.contactIconWrap{
+    @apply w-14 h-14 rounded-xl bg-[#EEEDDE] text-[#203239] flex items-center justify-center shrink-0;
+}
+
+/* modal scroll lock */
+body.modal-open{
+    overflow: hidden;
 }
