@@ -3,27 +3,28 @@
     const navToggle = document.getElementById("navToggle");
     const navMenu = document.getElementById("navMenu");
     const navIcon = navToggle ? navToggle.querySelector("i") : null;
+    const header = document.querySelector(".header");
 
     if (navToggle && navMenu && navIcon) {
         const openMenu = () => {
-            navMenu.classList.remove("hidden");
+            navMenu.classList.add("is-open");
             navToggle.setAttribute("aria-expanded", "true");
             navIcon.classList.remove("fa-bars-staggered");
             navIcon.classList.add("fa-xmark");
         };
 
         const closeMenu = () => {
-            navMenu.classList.add("hidden");
+            navMenu.classList.remove("is-open");
             navToggle.setAttribute("aria-expanded", "false");
             navIcon.classList.remove("fa-xmark");
             navIcon.classList.add("fa-bars-staggered");
         };
 
         navToggle.addEventListener("click", () => {
-            if (navMenu.classList.contains("hidden")) {
-                openMenu();
-            } else {
+            if (navMenu.classList.contains("is-open")) {
                 closeMenu();
+            } else {
+                openMenu();
             }
         });
 
@@ -40,6 +41,21 @@
                 closeMenu();
             }
         });
+
+        document.addEventListener("keydown", (event) => {
+            if (event.key === "Escape" && navMenu.classList.contains("is-open")) {
+                closeMenu();
+                navToggle.focus();
+            }
+        });
+    }
+
+    if (header) {
+        const onScroll = () => {
+            header.classList.toggle("is-scrolled", window.scrollY > 8);
+        };
+        onScroll();
+        window.addEventListener("scroll", onScroll, { passive: true });
     }
 
     const heroSearchBtn = document.getElementById("heroSearchBtn");
@@ -65,7 +81,7 @@
     const counters = document.querySelectorAll(".statNumber[data-target]");
 
     if (counters.length) {
-        const formatter = new Intl.NumberFormat("id-ID");
+        const formatter = new Intl.NumberFormat("en-US");
         const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
         const animateCounter = (element) => {
