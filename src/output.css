@@ -189,6 +189,9 @@
   }
 }
 @layer utilities {
+  .pointer-events-none {
+    pointer-events: none;
+  }
   .visible {
     visibility: visible;
   }
@@ -207,8 +210,8 @@
   .bottom-6 {
     bottom: calc(var(--spacing) * 6);
   }
-  .left-4 {
-    left: calc(var(--spacing) * 4);
+  .left-3\.5 {
+    left: calc(var(--spacing) * 3.5);
   }
   .left-6 {
     left: calc(var(--spacing) * 6);
@@ -275,9 +278,6 @@
   }
   .mb-6 {
     margin-bottom: calc(var(--spacing) * 6);
-  }
-  .ml-2 {
-    margin-left: calc(var(--spacing) * 2);
   }
   .ml-3 {
     margin-left: calc(var(--spacing) * 3);
@@ -384,6 +384,9 @@
   }
   .justify-center {
     justify-content: center;
+  }
+  .gap-2 {
+    gap: calc(var(--spacing) * 2);
   }
   .gap-3 {
     gap: calc(var(--spacing) * 3);
@@ -573,6 +576,9 @@
   .font-semibold {
     --tw-font-weight: var(--font-weight-semibold);
     font-weight: var(--font-weight-semibold);
+  }
+  .whitespace-nowrap {
+    white-space: nowrap;
   }
   .text-\[\#203239\] {
     color: #203239;
@@ -1175,9 +1181,13 @@ body {
   }
 }
 .inputBtn {
+  display: inline-flex;
   height: calc(var(--spacing) * 13);
   width: 100%;
   cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--spacing) * 2);
   border-radius: var(--radius-xl);
   background-color: #203239;
   padding-inline: calc(var(--spacing) * 8);
@@ -1186,6 +1196,7 @@ body {
   line-height: var(--tw-leading, var(--text-sm--line-height));
   --tw-font-weight: var(--font-weight-semibold);
   font-weight: var(--font-weight-semibold);
+  white-space: nowrap;
   color: var(--color-white);
   --tw-shadow: 0 1px 3px 0 var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 1px 2px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
   box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
@@ -2297,6 +2308,12 @@ body {
 @media (min-width: 1024px) {
   .statItem + .statItem {
     border-left: 1px solid rgba(255, 255, 255, 0.12);
+    padding-left: 1.5rem;
+  }
+}
+@media (min-width: 1280px) {
+  .statItem + .statItem {
+    padding-left: 2rem;
   }
 }
 .whyCard {
@@ -2664,6 +2681,9 @@ body {
   &:focus {
     --tw-ring-color: color-mix(in oklab, #FF7527 20%, transparent);
   }
+}
+.filterSearch {
+  padding-left: calc(var(--spacing) * 11);
 }
 .filterActions {
   display: flex;
