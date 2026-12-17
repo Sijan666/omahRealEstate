@@ -57,7 +57,7 @@ body {
 }
 
 .inputBtn{
-    @apply w-full sm:w-auto h-13 sm:h-14 lg:h-15 px-8 lg:px-10 bg-[#203239] text-white font-Poppins font-semibold text-sm sm:text-base rounded-xl cursor-pointer hover:bg-[#FF7527] hover:-translate-y-0.5 active:translate-y-0 shadow-sm hover:shadow-lg transition-all duration-300
+    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap w-full sm:w-auto h-13 sm:h-14 lg:h-15 px-8 lg:px-10 bg-[#203239] text-white font-Poppins font-semibold text-sm sm:text-base rounded-xl cursor-pointer hover:bg-[#FF7527] hover:-translate-y-0.5 active:translate-y-0 shadow-sm hover:shadow-lg transition-all duration-300
 }
 /* banner part */
 
@@ -338,6 +338,13 @@ body {
 @media (min-width: 1024px) {
     .statItem + .statItem {
         border-left: 1px solid rgba(255, 255, 255, 0.12);
+        padding-left: 1.5rem;
+    }
+}
+
+@media (min-width: 1280px) {
+    .statItem + .statItem {
+        padding-left: 2rem;
     }
 }
 
@@ -457,6 +464,10 @@ body {
 
 .filterControl{
     @apply w-full px-4 py-3 rounded-[10px] border border-[#203239]/15 bg-[#EEEDDE]/35 text-sm font-Poppins text-[#203239] outline-none focus:border-[#FF7527] focus:ring-2 focus:ring-[#FF7527]/20 duration-300
+}
+
+.filterSearch{
+    @apply pl-11
 }
 
 .filterActions{
