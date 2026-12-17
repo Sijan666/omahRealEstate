@@ -213,7 +213,7 @@
                 '<div class="propImgWrap">' +
                     '<img src="' + property.img + '" alt="' + property.title + " in " + property.city + '" class="propImg" loading="lazy">' +
                     badge +
-                    '<span class="propType">' + typeLabel + "</span>" +
+                    '<span class="propType">' + (typeLabels[property.type] || property.type) + "</span>" +
                 "</div>" +
                 '<div class="propBody">' +
                     '<h3 class="propTitle">' + property.title + "</h3>" +
@@ -294,14 +294,14 @@
         }
 
         if (loadMoreBtn) {
-            const remaining = filtered.length - visibleItems.length;
+            const hasMore = filtered.length > state.visible;
+            const remaining = Math.max(filtered.length - visibleItems.length, 0);
 
-            if (remaining > 0) {
-                loadMoreBtn.classList.remove("isHidden");
+            loadMoreBtn.classList.toggle("isHidden", !hasMore);
+
+            if (hasMore) {
                 loadMoreBtn.innerHTML =
                     'Load More (' + remaining + ') <i class="fa-solid fa-chevron-down"></i>';
-            } else {
-                loadMoreBtn.classList.add("isHidden");
             }
         }
     };
